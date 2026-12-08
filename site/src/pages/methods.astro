@@ -76,8 +76,17 @@ const checksOlder = checks.date !== manifest.snapshot_date;
     </p>
     <p>
       <strong>Work types.</strong> Journal articles and reviews that are not retracted. Books and book chapters are
-      counted separately on each profile and are not in any other figure. Editorials, letters, preprints, datasets and
-      conference papers are not counted.
+      counted separately on each profile and are not in any other figure. Editorials, letters, preprints, datasets,
+      conference papers, conference abstracts, book reviews and peer reviews are not counted. OpenAlex began labeling
+      conference abstracts, book reviews and peer reviews separately in late November 2026; before that, many were
+      labeled as articles, so figures from earlier data included some of them.
+    </p>
+    <p>
+      <strong>Affiliation corrections.</strong> OpenAlex matches authors to institutions automatically. Every credit was
+      checked against the authors’ own affiliation text, and known errors are corrected: for example, authors at
+      Washington College in Maryland matched to Trinity, a New York school and Northwestern University’s LEAP center
+      matched to Yale, and the Université Saint-Joseph in Beirut matched to the University of Saint Joseph. Articles from
+      Quinnipiac’s Frank H. Netter MD School of Medicine that OpenAlex credits to Yale are credited to Quinnipiac.
     </p>
     <p>
       <strong>Publishers and subjects.</strong> Publishers are grouped under their parent company, as OpenAlex records
@@ -100,12 +109,13 @@ const checksOlder = checks.date !== manifest.snapshot_date;
       <tbody>
         <tr><th scope="row">Repository-only records with no DOI (mostly student work, course material and catalog stubs that OpenAlex types as articles)</th><td class="r">{n(exclusions('repository_record_no_doi'))}</td></tr>
         <tr><th scope="row">Meeting abstracts printed in journal supplements (Neurology, The FASEB Journal, Journal of Clinical Oncology, American Heart Association journals, Blood and a few others), found by their DOI pattern</th><td class="r">{n(exclusions('meeting_abstract'))}</td></tr>
-        <tr><th scope="row">Known affiliation errors: authors at Washington College in Maryland matched to Trinity College (founded as Washington College), where no Connecticut author remained</th><td class="r">{n(exclusions('affiliation_correction_no_ct_institution'))}</td></tr>
+        <tr><th scope="row">Known affiliation errors (see Affiliation corrections above) that left no Connecticut institution on the article</th><td class="r">{n(exclusions('affiliation_correction_no_ct_institution'))}</td></tr>
       </tbody>
     </table>
     <p class="small muted">
-      The list of excluded works is on the <a href="/downloads/#data-quality">Downloads page</a>. Meeting abstracts without
-      one of the known DOI patterns are still counted, so a few remain.
+      The list of excluded works is on the <a href="/downloads/#data-quality">Downloads page</a>. Since late November 2026
+      OpenAlex labels most conference abstracts itself, so they are no longer counted as articles at all; the DOI rule
+      above catches others. A few may remain.
     </p>
   </section>
 
@@ -253,8 +263,10 @@ const checksOlder = checks.date !== manifest.snapshot_date;
         Digital Commons repositories and in Yale’s EliScholar that offer a public download but are marked not free in
         OpenAlex. Up to 553 articles called closed have such a record (an upper bound, because some records hold no file).
         The Journal of Financial Crises, published by Yale on EliScholar, appears free to read but has 143 articles
-        labeled closed. Free-to-read shares are therefore slightly too low for some institutions, notably Fairfield and the
-        University of New Haven. Source: the <a href={report}>cross-check report</a>.
+        labeled closed. Since late November 2026 OpenAlex has recognized many of these repository copies (at Fairfield, 30
+        of 108; the other Fairfield records checked offered no public full text, so they are rightly counted as closed).
+        Free-to-read shares may still be slightly too low for some institutions. Sources: the
+        {' '}<a href={report}>cross-check report</a> and the <a href={`${REPO_URL}/blob/main/docs/verification.md`}>verification notes</a>.
       </li>
       <li>
         <strong>Affiliation errors.</strong> OpenAlex matches authors to institutions automatically. Spot checks of the raw

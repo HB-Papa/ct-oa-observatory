@@ -7,7 +7,8 @@
       "Figures now use OpenAlex data downloaded on 2026-12-08.",
       "Statewide share free to read, 2015 to 2025: 68.4% (was 67.6%). Articles counted: 166,053 (was 174,060).",
       "Without Yale: 60.4% (was 60.0%).",
-      "Approved by Chris on 2026-12-07. OpenAlex introduced a conference-abstract work type in late November 2026 and reclassified about 5% of records it had typed as articles. A check of 500 previously counted articles found 25 now typed as conference abstracts. The project already excludes meeting abstracts."
+      "Fewer articles are counted (about 5% fewer) because OpenAlex now labels conference abstracts, book reviews and peer reviews separately instead of as articles. This was checked and accepted by hand.",
+      "Institution credits were checked against each author's affiliation text and known errors corrected. For example, articles from Quinnipiac's Frank H. Netter MD School of Medicine that OpenAlex credited to Yale now count for Quinnipiac. See the Methods page."
     ]
   },
   {

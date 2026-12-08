@@ -240,3 +240,10 @@ Each entry: the choice, the alternatives, and why. Newest at the bottom.
 - **Not changed:** credits with no affiliation text, or with text too vague to tell (kept, as OpenAlex has them). OpenAlex has not been told of the errors; reporting them is a possible follow-up.
 - **Harvest check:** moved credits are excluded from the comparison with OpenAlex's own counts (s05), so the refresh gate still compares like with like.
 - **Timing:** published with the 2026-12-03 refresh, as Chris asked. The refresh adds its own changelog entry; a line about these corrections should be added afterwards.
+
+
+## 2026-12-07 — Accepting OpenAlex's work-type change
+- **What happened:** the 2026-12-04 scheduled refresh stopped because statewide articles fell 4.6%, above the 2% limit (Yale -5.4%, every year -4% to -7%). OpenAlex had introduced new work types (conference abstract, book review, peer review and others) and moved records it had typed as articles into them. Of 500 articles counted on 2026-11-15, 25 (5%) are now typed as conference abstracts; their titles confirm it.
+- **Choice:** accept the change (Chris approved). It does what the project's meeting-abstract rule set out to do, more completely.
+- **How:** hand-started runs can now accept a larger change with a written reason (`--accept`, workflow input `accept_reason`), recorded in the run report and the changelog. The harvest completeness check can never be overridden. Scheduled runs keep the strict limits. **Alternative:** raise the limits permanently (rejected: they would no longer catch a broken download).
+- **Also:** the Methods page now lists the newly excluded types and explains the affiliation corrections; a text check (`site/scripts/check-text.cjs`) now runs on every build in the workflow.

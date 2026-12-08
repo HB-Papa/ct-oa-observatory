@@ -99,6 +99,7 @@ jobs:
         run: |
           npm ci
           npm run build
+          npm run check:text
 
       - name: Commit the refreshed data
         run: |
