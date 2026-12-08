@@ -1,581 +1,582 @@
 {
  "meta": {
-  "list_records": 194615,
-  "list_unique": 194615,
+  "list_records": 185915,
+  "list_unique": 185915,
   "list_dupes": 0,
-  "single_records": 3395,
-  "truncated_in_list": 3395,
+  "single_records": 3398,
+  "truncated_in_list": 3398,
   "truncated_without_full": 0,
-  "replaced": 3395,
+  "replaced": 3398,
   "single_not_in_list": 0,
   "out_of_scope": 0,
   "in_scope_no_inst": 0,
   "in_scope_no_inst_sample": []
  },
  "per_year": {
-  "2015": 12711,
-  "2016": 13324,
-  "2017": 13604,
-  "2018": 13938,
-  "2019": 14806,
-  "2020": 17069,
-  "2021": 17336,
-  "2022": 16805,
-  "2023": 17025,
-  "2024": 18191,
-  "2025": 19251,
-  "2026": 17987
+  "2015": 12281,
+  "2016": 12762,
+  "2017": 12940,
+  "2018": 13313,
+  "2019": 14024,
+  "2020": 16313,
+  "2021": 16692,
+  "2022": 16100,
+  "2023": 16193,
+  "2024": 17254,
+  "2025": 18181,
+  "2026": 17663
  },
  "excluded_A": {
-  "total": 1863,
-  "2015": 235,
-  "2016": 203,
-  "2017": 148,
-  "2018": 146,
-  "2019": 118,
-  "2020": 122,
-  "2021": 104,
-  "2022": 70,
-  "2023": 75,
-  "2024": 89,
-  "2025": 124,
-  "2026": 429
+  "total": 2029,
+  "2015": 238,
+  "2016": 201,
+  "2017": 155,
+  "2018": 165,
+  "2019": 127,
+  "2020": 134,
+  "2021": 117,
+  "2022": 102,
+  "2023": 83,
+  "2024": 103,
+  "2025": 136,
+  "2026": 468
  },
  "excluded_meeting_abstracts": {
-  "total": 685,
-  "2015": 39,
-  "2016": 57,
-  "2017": 69,
-  "2018": 64,
-  "2019": 75,
-  "2020": 64,
-  "2021": 50,
-  "2022": 61,
+  "total": 71,
+  "2016": 2,
+  "2017": 2,
+  "2018": 3,
+  "2019": 2,
+  "2020": 12,
+  "2021": 3,
+  "2022": 3,
   "2023": 4,
   "2024": 14,
-  "2025": 83,
-  "2026": 105
+  "2025": 18,
+  "2026": 8
  },
  "excluded_trinity_correction": {
-  "2015": 1,
-  "2016": 1,
+  "2015": 10,
+  "2016": 6,
   "2017": 1,
-  "2018": 1,
-  "2019": 3,
-  "2020": 2,
-  "2021": 3,
-  "2023": 4,
-  "2024": 1,
-  "2026": 3
+  "2018": 5,
+  "2019": 14,
+  "2020": 9,
+  "2021": 7,
+  "2022": 3,
+  "2023": 8,
+  "2024": 9,
+  "2025": 11,
+  "2026": 16
  },
  "works": {
-  "statewide": 174060,
-  "statewide_no_yale": 62224,
-  "yale": 115117,
-  "uconn": 45302,
-  "wesleyan": 2723,
-  "trinity": 858,
+  "statewide": 166053,
+  "statewide_no_yale": 60305,
+  "yale": 108910,
+  "uconn": 43613,
+  "wesleyan": 2707,
+  "trinity": 851,
   "conncoll": 690,
-  "quinnipiac": 2444,
-  "fairfield": 1759,
-  "sacredheart": 1347,
-  "hartford": 1205,
-  "newhaven": 1897,
-  "scsu": 1660,
-  "ccsu": 1402,
-  "wcsu": 421,
-  "ecsu": 577,
+  "quinnipiac": 2331,
+  "fairfield": 1750,
+  "sacredheart": 1318,
+  "hartford": 1187,
+  "newhaven": 1894,
+  "scsu": 1651,
+  "ccsu": 1383,
+  "wcsu": 420,
+  "ecsu": 568,
   "uscga": 192,
-  "bridgeport": 760,
-  "usj": 509
+  "bridgeport": 759,
+  "usj": 482
  },
  "oa": {
   "statewide": {
-   "diamond": 1648,
-   "oa_fee_unconfirmed": 8365,
-   "gold": 34815,
-   "hybrid": 17110,
-   "bronze": 24677,
-   "green": 31099,
-   "closed": 56346,
+   "diamond": 1637,
+   "oa_fee_unconfirmed": 7438,
+   "gold": 34916,
+   "hybrid": 16958,
+   "bronze": 20390,
+   "green": 32291,
+   "closed": 52423,
    "_other": 0
   },
   "statewide_no_yale": {
-   "diamond": 376,
-   "oa_fee_unconfirmed": 4059,
-   "gold": 11260,
-   "hybrid": 5139,
-   "bronze": 7575,
-   "green": 8898,
-   "closed": 24917,
+   "diamond": 375,
+   "oa_fee_unconfirmed": 3809,
+   "gold": 11273,
+   "hybrid": 5130,
+   "bronze": 6539,
+   "green": 9278,
+   "closed": 23901,
    "_other": 0
   },
   "yale": {
-   "diamond": 1295,
-   "oa_fee_unconfirmed": 4399,
-   "gold": 24293,
-   "hybrid": 12277,
-   "bronze": 17560,
-   "green": 22900,
-   "closed": 32393,
+   "diamond": 1280,
+   "oa_fee_unconfirmed": 3707,
+   "gold": 24383,
+   "hybrid": 12132,
+   "bronze": 14232,
+   "green": 23738,
+   "closed": 29438,
    "_other": 0
   },
   "uconn": {
-   "diamond": 203,
-   "oa_fee_unconfirmed": 2335,
-   "gold": 8717,
-   "hybrid": 3717,
-   "bronze": 5773,
-   "green": 6955,
-   "closed": 17602,
+   "diamond": 209,
+   "oa_fee_unconfirmed": 2120,
+   "gold": 8697,
+   "hybrid": 3700,
+   "bronze": 4928,
+   "green": 7217,
+   "closed": 16742,
    "_other": 0
   },
   "wesleyan": {
    "diamond": 7,
-   "oa_fee_unconfirmed": 152,
-   "gold": 457,
-   "hybrid": 292,
-   "bronze": 467,
-   "green": 503,
-   "closed": 845,
+   "oa_fee_unconfirmed": 148,
+   "gold": 463,
+   "hybrid": 291,
+   "bronze": 439,
+   "green": 510,
+   "closed": 849,
    "_other": 0
   },
   "trinity": {
    "diamond": 0,
-   "oa_fee_unconfirmed": 45,
-   "gold": 170,
+   "oa_fee_unconfirmed": 40,
+   "gold": 175,
    "hybrid": 67,
-   "bronze": 81,
-   "green": 154,
-   "closed": 341,
+   "bronze": 76,
+   "green": 158,
+   "closed": 335,
    "_other": 0
   },
   "conncoll": {
    "diamond": 1,
    "oa_fee_unconfirmed": 67,
-   "gold": 84,
-   "hybrid": 57,
-   "bronze": 73,
-   "green": 86,
-   "closed": 322,
+   "gold": 82,
+   "hybrid": 66,
+   "bronze": 64,
+   "green": 97,
+   "closed": 313,
    "_other": 0
   },
   "quinnipiac": {
    "diamond": 2,
-   "oa_fee_unconfirmed": 181,
-   "gold": 427,
-   "hybrid": 182,
-   "bronze": 232,
-   "green": 219,
-   "closed": 1201,
+   "oa_fee_unconfirmed": 184,
+   "gold": 434,
+   "hybrid": 180,
+   "bronze": 184,
+   "green": 232,
+   "closed": 1115,
    "_other": 0
   },
   "fairfield": {
-   "diamond": 134,
-   "oa_fee_unconfirmed": 123,
-   "gold": 165,
+   "diamond": 135,
+   "oa_fee_unconfirmed": 120,
+   "gold": 172,
    "hybrid": 181,
-   "bronze": 172,
-   "green": 214,
-   "closed": 770,
+   "bronze": 151,
+   "green": 234,
+   "closed": 757,
    "_other": 0
   },
   "sacredheart": {
    "diamond": 1,
-   "oa_fee_unconfirmed": 164,
-   "gold": 159,
-   "hybrid": 91,
-   "bronze": 90,
-   "green": 96,
-   "closed": 746,
+   "oa_fee_unconfirmed": 158,
+   "gold": 152,
+   "hybrid": 90,
+   "bronze": 82,
+   "green": 99,
+   "closed": 736,
    "_other": 0
   },
   "hartford": {
    "diamond": 4,
-   "oa_fee_unconfirmed": 113,
-   "gold": 161,
-   "hybrid": 71,
-   "bronze": 108,
-   "green": 135,
-   "closed": 613,
+   "oa_fee_unconfirmed": 108,
+   "gold": 165,
+   "hybrid": 70,
+   "bronze": 106,
+   "green": 137,
+   "closed": 597,
    "_other": 0
   },
   "newhaven": {
-   "diamond": 11,
-   "oa_fee_unconfirmed": 262,
-   "gold": 321,
-   "hybrid": 232,
-   "bronze": 201,
-   "green": 203,
-   "closed": 667,
+   "diamond": 10,
+   "oa_fee_unconfirmed": 256,
+   "gold": 331,
+   "hybrid": 233,
+   "bronze": 181,
+   "green": 215,
+   "closed": 668,
    "_other": 0
   },
   "scsu": {
-   "diamond": 17,
-   "oa_fee_unconfirmed": 181,
-   "gold": 189,
-   "hybrid": 113,
-   "bronze": 194,
-   "green": 208,
-   "closed": 758,
+   "diamond": 14,
+   "oa_fee_unconfirmed": 180,
+   "gold": 190,
+   "hybrid": 116,
+   "bronze": 177,
+   "green": 220,
+   "closed": 754,
    "_other": 0
   },
   "ccsu": {
-   "diamond": 5,
+   "diamond": 3,
    "oa_fee_unconfirmed": 176,
-   "gold": 206,
+   "gold": 201,
    "hybrid": 61,
-   "bronze": 99,
-   "green": 116,
-   "closed": 739,
+   "bronze": 91,
+   "green": 121,
+   "closed": 730,
    "_other": 0
   },
   "wcsu": {
-   "diamond": 2,
+   "diamond": 1,
    "oa_fee_unconfirmed": 64,
-   "gold": 53,
+   "gold": 54,
    "hybrid": 10,
-   "bronze": 45,
-   "green": 42,
-   "closed": 205,
+   "bronze": 40,
+   "green": 47,
+   "closed": 204,
    "_other": 0
   },
   "ecsu": {
    "diamond": 3,
-   "oa_fee_unconfirmed": 63,
-   "gold": 80,
+   "oa_fee_unconfirmed": 59,
+   "gold": 81,
    "hybrid": 54,
-   "bronze": 50,
-   "green": 48,
-   "closed": 279,
+   "bronze": 41,
+   "green": 61,
+   "closed": 269,
    "_other": 0
   },
   "uscga": {
    "diamond": 1,
    "oa_fee_unconfirmed": 34,
-   "gold": 25,
+   "gold": 26,
    "hybrid": 12,
-   "bronze": 22,
-   "green": 22,
-   "closed": 76,
+   "bronze": 21,
+   "green": 26,
+   "closed": 72,
    "_other": 0
   },
   "bridgeport": {
    "diamond": 3,
    "oa_fee_unconfirmed": 156,
-   "gold": 227,
-   "hybrid": 72,
-   "bronze": 96,
+   "gold": 228,
+   "hybrid": 73,
+   "bronze": 92,
    "green": 48,
-   "closed": 158,
+   "closed": 159,
    "_other": 0
   },
   "usj": {
-   "diamond": 2,
-   "oa_fee_unconfirmed": 68,
-   "gold": 77,
-   "hybrid": 28,
-   "bronze": 44,
-   "green": 49,
-   "closed": 241,
+   "diamond": 1,
+   "oa_fee_unconfirmed": 63,
+   "gold": 75,
+   "hybrid": 27,
+   "bronze": 28,
+   "green": 56,
+   "closed": 232,
    "_other": 0
   }
  },
  "free_share": {
   "statewide": {
-   "free": 117714,
-   "n": 174060,
-   "share": 0.6762840399862117
+   "free": 113630,
+   "n": 166053,
+   "share": 0.6842995910944096
   },
   "statewide_no_yale": {
-   "free": 37307,
-   "n": 62224,
-   "share": 0.599559655438416
+   "free": 36404,
+   "n": 60305,
+   "share": 0.6036647044192024
   },
   "yale": {
-   "free": 82724,
-   "n": 115117,
-   "share": 0.7186080248790361
+   "free": 79472,
+   "n": 108910,
+   "share": 0.7297034248462033
   },
   "uconn": {
-   "free": 27700,
-   "n": 45302,
-   "share": 0.6114520330228246
+   "free": 26871,
+   "n": 43613,
+   "share": 0.6161236328617614
   },
   "wesleyan": {
-   "free": 1878,
-   "n": 2723,
-   "share": 0.689680499449137
+   "free": 1858,
+   "n": 2707,
+   "share": 0.6863686738086443
   },
   "trinity": {
-   "free": 517,
-   "n": 858,
-   "share": 0.6025641025641025
+   "free": 516,
+   "n": 851,
+   "share": 0.6063454759106933
   },
   "conncoll": {
-   "free": 368,
+   "free": 377,
    "n": 690,
-   "share": 0.5333333333333333
+   "share": 0.5463768115942029
   },
   "quinnipiac": {
-   "free": 1243,
-   "n": 2444,
-   "share": 0.5085924713584288
+   "free": 1216,
+   "n": 2331,
+   "share": 0.5216645216645217
   },
   "fairfield": {
-   "free": 989,
-   "n": 1759,
-   "share": 0.5622512791358727
+   "free": 993,
+   "n": 1750,
+   "share": 0.5674285714285714
   },
   "sacredheart": {
-   "free": 601,
-   "n": 1347,
-   "share": 0.4461766889383816
+   "free": 582,
+   "n": 1318,
+   "share": 0.44157814871016693
   },
   "hartford": {
-   "free": 592,
-   "n": 1205,
-   "share": 0.4912863070539419
+   "free": 590,
+   "n": 1187,
+   "share": 0.4970513900589722
   },
   "newhaven": {
-   "free": 1230,
-   "n": 1897,
-   "share": 0.6483921982076963
+   "free": 1226,
+   "n": 1894,
+   "share": 0.6473072861668426
   },
   "scsu": {
-   "free": 902,
-   "n": 1660,
-   "share": 0.5433734939759036
+   "free": 897,
+   "n": 1651,
+   "share": 0.5433070866141733
   },
   "ccsu": {
-   "free": 663,
-   "n": 1402,
-   "share": 0.47289586305278175
+   "free": 653,
+   "n": 1383,
+   "share": 0.47216196673897326
   },
   "wcsu": {
    "free": 216,
-   "n": 421,
-   "share": 0.5130641330166271
+   "n": 420,
+   "share": 0.5142857142857142
   },
   "ecsu": {
-   "free": 298,
-   "n": 577,
-   "share": 0.5164644714038128
+   "free": 299,
+   "n": 568,
+   "share": 0.5264084507042254
   },
   "uscga": {
-   "free": 116,
+   "free": 120,
    "n": 192,
-   "share": 0.6041666666666666
+   "share": 0.625
   },
   "bridgeport": {
-   "free": 602,
-   "n": 760,
-   "share": 0.7921052631578948
+   "free": 600,
+   "n": 759,
+   "share": 0.7905138339920948
   },
   "usj": {
-   "free": 268,
-   "n": 509,
-   "share": 0.5265225933202358
+   "free": 250,
+   "n": 482,
+   "share": 0.5186721991701245
   }
  },
  "apc": {
   "statewide": {
    "upper": {
-    "works": 51925,
-    "priced": 45639,
-    "usd": 145279579
+    "works": 51874,
+    "priced": 45615,
+    "usd": 144083689
    },
    "corresponding": {
-    "works": 22490,
-    "priced": 19727,
-    "usd": 59827698
+    "works": 22755,
+    "priced": 19995,
+    "usd": 60118128
    }
   },
   "statewide_no_yale": {
    "upper": {
-    "works": 16399,
-    "priced": 14300,
-    "usd": 40796344
+    "works": 16403,
+    "priced": 14306,
+    "usd": 40386534
    },
    "corresponding": {
-    "works": 7386,
-    "priced": 6372,
-    "usd": 16712414
+    "works": 7478,
+    "priced": 6454,
+    "usd": 16740159
    }
   },
   "yale": {
    "upper": {
-    "works": 36570,
-    "priced": 32274,
-    "usd": 107629988
+    "works": 36515,
+    "priced": 32244,
+    "usd": 106827192
    },
    "corresponding": {
-    "works": 15205,
-    "priced": 13447,
-    "usd": 43403154
+    "works": 15382,
+    "priced": 13638,
+    "usd": 43677698
    }
   },
   "uconn": {
    "upper": {
-    "works": 12434,
-    "priced": 11134,
-    "usd": 32584284
+    "works": 12397,
+    "priced": 11111,
+    "usd": 32244605
    },
    "corresponding": {
-    "works": 5594,
-    "priced": 4995,
-    "usd": 13554312
+    "works": 5663,
+    "priced": 5066,
+    "usd": 13625056
    }
   },
   "wesleyan": {
    "upper": {
-    "works": 749,
-    "priced": 640,
-    "usd": 2008165
+    "works": 754,
+    "priced": 645,
+    "usd": 2014064
    },
    "corresponding": {
-    "works": 279,
-    "priced": 240,
-    "usd": 660294
+    "works": 281,
+    "priced": 243,
+    "usd": 661581
    }
   },
   "trinity": {
    "upper": {
-    "works": 237,
-    "priced": 202,
-    "usd": 513500
+    "works": 242,
+    "priced": 207,
+    "usd": 523520
    },
    "corresponding": {
-    "works": 121,
-    "priced": 101,
-    "usd": 229027
+    "works": 125,
+    "priced": 105,
+    "usd": 236019
    }
   },
   "conncoll": {
    "upper": {
-    "works": 141,
-    "priced": 125,
-    "usd": 332594
+    "works": 148,
+    "priced": 123,
+    "usd": 325024
    },
    "corresponding": {
-    "works": 65,
-    "priced": 58,
-    "usd": 142019
+    "works": 73,
+    "priced": 57,
+    "usd": 138202
    }
   },
   "quinnipiac": {
    "upper": {
-    "works": 609,
-    "priced": 525,
-    "usd": 1235499
+    "works": 614,
+    "priced": 530,
+    "usd": 1226580
    },
    "corresponding": {
-    "works": 228,
-    "priced": 178,
-    "usd": 346421
+    "works": 231,
+    "priced": 180,
+    "usd": 342629
    }
   },
   "fairfield": {
    "upper": {
-    "works": 346,
-    "priced": 264,
-    "usd": 786834
+    "works": 353,
+    "priced": 271,
+    "usd": 788949
    },
    "corresponding": {
     "works": 127,
     "priced": 92,
-    "usd": 243947
+    "usd": 235167
    }
   },
   "sacredheart": {
    "upper": {
-    "works": 250,
-    "priced": 189,
-    "usd": 480617
+    "works": 242,
+    "priced": 182,
+    "usd": 429425
    },
    "corresponding": {
-    "works": 101,
-    "priced": 71,
-    "usd": 174618
+    "works": 100,
+    "priced": 70,
+    "usd": 159569
    }
   },
   "hartford": {
    "upper": {
-    "works": 232,
-    "priced": 198,
-    "usd": 475721
+    "works": 235,
+    "priced": 202,
+    "usd": 477824
    },
    "corresponding": {
-    "works": 96,
-    "priced": 80,
-    "usd": 179796
+    "works": 94,
+    "priced": 79,
+    "usd": 176089
    }
   },
   "newhaven": {
    "upper": {
-    "works": 553,
-    "priced": 368,
-    "usd": 945096
+    "works": 564,
+    "priced": 377,
+    "usd": 950241
    },
    "corresponding": {
-    "works": 247,
-    "priced": 158,
-    "usd": 385811
+    "works": 253,
+    "priced": 163,
+    "usd": 393527
    }
   },
   "scsu": {
    "upper": {
-    "works": 302,
-    "priced": 239,
-    "usd": 647824
+    "works": 306,
+    "priced": 240,
+    "usd": 648229
    },
    "corresponding": {
-    "works": 108,
+    "works": 109,
     "priced": 88,
-    "usd": 200219
+    "usd": 197794
    }
   },
   "ccsu": {
    "upper": {
-    "works": 267,
-    "priced": 222,
-    "usd": 480698
+    "works": 262,
+    "priced": 217,
+    "usd": 440685
    },
    "corresponding": {
-    "works": 126,
-    "priced": 102,
-    "usd": 174741
+    "works": 122,
+    "priced": 97,
+    "usd": 150949
    }
   },
   "wcsu": {
    "upper": {
-    "works": 63,
-    "priced": 55,
-    "usd": 115501
+    "works": 64,
+    "priced": 56,
+    "usd": 116209
    },
    "corresponding": {
-    "works": 27,
-    "priced": 20,
-    "usd": 31494
+    "works": 28,
+    "priced": 21,
+    "usd": 32042
    }
   },
   "ecsu": {
    "upper": {
-    "works": 134,
-    "priced": 93,
-    "usd": 203985
+    "works": 135,
+    "priced": 95,
+    "usd": 200966
    },
    "corresponding": {
-    "works": 68,
-    "priced": 34,
-    "usd": 67527
+    "works": 70,
+    "priced": 36,
+    "usd": 65600
    }
   },
   "uscga": {
    "upper": {
-    "works": 37,
-    "priced": 31,
-    "usd": 78532
+    "works": 38,
+    "priced": 32,
+    "usd": 79270
    },
    "corresponding": {
     "works": 9,
@@ -585,176 +586,176 @@
   },
   "bridgeport": {
    "upper": {
-    "works": 299,
-    "priced": 234,
-    "usd": 480187
+    "works": 301,
+    "priced": 235,
+    "usd": 484224
    },
    "corresponding": {
     "works": 199,
-    "priced": 154,
-    "usd": 321838
+    "priced": 153,
+    "usd": 324935
    }
   },
   "usj": {
    "upper": {
-    "works": 105,
-    "priced": 87,
-    "usd": 210177
+    "works": 102,
+    "priced": 84,
+    "usd": 203259
    },
    "corresponding": {
-    "works": 30,
-    "priced": 26,
-    "usd": 57749
+    "works": 31,
+    "priced": 27,
+    "usd": 57219
    }
   }
  },
  "corr_coverage": {
   "statewide": {
-   "n": 174060,
-   "with": 145969,
-   "share": 0.8386131219119843
+   "n": 166053,
+   "with": 143235,
+   "share": 0.8625860418059295
   },
   "statewide_no_yale": {
-   "n": 62224,
-   "with": 52296,
-   "share": 0.8404474157881203
+   "n": 60305,
+   "with": 51748,
+   "share": 0.8581046347732361
   },
   "yale": {
-   "n": 115117,
-   "with": 96364,
-   "share": 0.8370961717209447
+   "n": 108910,
+   "with": 94161,
+   "share": 0.8645762556239096
   },
   "uconn": {
-   "n": 45302,
-   "with": 38407,
-   "share": 0.8477992141627301
+   "n": 43613,
+   "with": 37924,
+   "share": 0.8695572421067113
   },
   "wesleyan": {
-   "n": 2723,
-   "with": 2242,
-   "share": 0.8233565919941241
+   "n": 2707,
+   "with": 2238,
+   "share": 0.8267454746952346
   },
   "trinity": {
-   "n": 858,
-   "with": 773,
-   "share": 0.9009324009324009
+   "n": 851,
+   "with": 769,
+   "share": 0.9036427732079906
   },
   "conncoll": {
    "n": 690,
-   "with": 623,
-   "share": 0.9028985507246376
+   "with": 625,
+   "share": 0.9057971014492754
   },
   "quinnipiac": {
-   "n": 2444,
-   "with": 2010,
-   "share": 0.8224222585924713
+   "n": 2331,
+   "with": 1980,
+   "share": 0.8494208494208494
   },
   "fairfield": {
-   "n": 1759,
-   "with": 1340,
-   "share": 0.7617964752700398
+   "n": 1750,
+   "with": 1336,
+   "share": 0.7634285714285715
   },
   "sacredheart": {
-   "n": 1347,
-   "with": 1111,
-   "share": 0.8247958426132146
+   "n": 1318,
+   "with": 1101,
+   "share": 0.8353566009104704
   },
   "hartford": {
-   "n": 1205,
-   "with": 982,
-   "share": 0.8149377593360996
+   "n": 1187,
+   "with": 971,
+   "share": 0.8180286436394272
   },
   "newhaven": {
-   "n": 1897,
-   "with": 1563,
-   "share": 0.8239325250395361
+   "n": 1894,
+   "with": 1572,
+   "share": 0.8299894403379092
   },
   "scsu": {
-   "n": 1660,
-   "with": 1254,
-   "share": 0.755421686746988
+   "n": 1651,
+   "with": 1253,
+   "share": 0.7589339794064204
   },
   "ccsu": {
-   "n": 1402,
-   "with": 1133,
-   "share": 0.8081312410841655
+   "n": 1383,
+   "with": 1129,
+   "share": 0.8163412870571222
   },
   "wcsu": {
-   "n": 421,
-   "with": 350,
-   "share": 0.831353919239905
+   "n": 420,
+   "with": 349,
+   "share": 0.830952380952381
   },
   "ecsu": {
-   "n": 577,
-   "with": 482,
-   "share": 0.8353552859618717
+   "n": 568,
+   "with": 477,
+   "share": 0.8397887323943662
   },
   "uscga": {
    "n": 192,
-   "with": 153,
-   "share": 0.796875
+   "with": 152,
+   "share": 0.7916666666666666
   },
   "bridgeport": {
-   "n": 760,
-   "with": 633,
-   "share": 0.8328947368421052
+   "n": 759,
+   "with": 635,
+   "share": 0.836627140974967
   },
   "usj": {
-   "n": 509,
-   "with": 421,
-   "share": 0.8271119842829077
+   "n": 482,
+   "with": 413,
+   "share": 0.8568464730290456
   }
  },
  "publishers_top": [
   {
    "publisher": "Elsevier BV",
-   "works": 41329,
-   "closed": 15367
+   "works": 36121,
+   "closed": 12562
   },
   {
    "publisher": "Springer Nature",
-   "works": 21865,
-   "closed": 6136
+   "works": 22010,
+   "closed": 5981
   },
   {
    "publisher": "Wiley",
-   "works": 15948,
-   "closed": 5546
-  },
-  {
-   "publisher": "Wolters Kluwer",
-   "works": 9572,
-   "closed": 5284
+   "works": 15444,
+   "closed": 5909
   },
   {
    "publisher": "Informa",
-   "works": 7234,
-   "closed": 4443
+   "works": 7567,
+   "closed": 4498
+  },
+  {
+   "publisher": "Wolters Kluwer",
+   "works": 8995,
+   "closed": 4479
   },
   {
    "publisher": "SAGE Publishing",
-   "works": 6741,
-   "closed": 3473
+   "works": 6850,
+   "closed": 3538
   },
   {
    "publisher": "University of Oxford",
-   "works": 8090,
-   "closed": 1846
+   "works": 7831,
+   "closed": 1868
   },
   {
    "publisher": "American Chemical Society",
-   "works": 3237,
-   "closed": 1727
+   "works": 3220,
+   "closed": 1682
   },
   {
    "publisher": "Institute of Electrical and Electronics Engineers",
-   "works": 1585,
-   "closed": 864
+   "works": 1592,
+   "closed": 862
   },
   {
    "publisher": "University of Cambridge",
-   "works": 2258,
-   "closed": 797
+   "works": 2172,
+   "closed": 783
   }
  ]
 }

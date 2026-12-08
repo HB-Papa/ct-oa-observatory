@@ -1,229 +1,229 @@
 entity,entity_name,publication_year,period,works,free_to_read,free_to_read_share
-bridgeport,University of Bridgeport,2015,complete,48,32,0.6666666666666666
-bridgeport,University of Bridgeport,2016,complete,87,66,0.7586206896551724
+bridgeport,University of Bridgeport,2015,complete,48,33,0.6875
+bridgeport,University of Bridgeport,2016,complete,88,67,0.7613636363636364
 bridgeport,University of Bridgeport,2017,complete,67,49,0.7313432835820896
-bridgeport,University of Bridgeport,2018,complete,98,78,0.7959183673469388
-bridgeport,University of Bridgeport,2019,complete,62,46,0.7419354838709677
+bridgeport,University of Bridgeport,2018,complete,97,78,0.8041237113402062
+bridgeport,University of Bridgeport,2019,complete,62,45,0.7258064516129032
 bridgeport,University of Bridgeport,2020,complete,66,45,0.6818181818181818
-bridgeport,University of Bridgeport,2021,complete,53,40,0.7547169811320755
-bridgeport,University of Bridgeport,2022,complete,50,37,0.74
+bridgeport,University of Bridgeport,2021,complete,52,39,0.75
+bridgeport,University of Bridgeport,2022,complete,49,36,0.7346938775510204
 bridgeport,University of Bridgeport,2023,complete,47,42,0.8936170212765957
-bridgeport,University of Bridgeport,2024,complete,61,54,0.8852459016393442
+bridgeport,University of Bridgeport,2024,complete,62,53,0.8548387096774194
 bridgeport,University of Bridgeport,2025,complete,121,113,0.9338842975206612
-bridgeport,University of Bridgeport,2026,incomplete,72,60,0.8333333333333334
-ccsu,Central Connecticut State University,2015,complete,93,38,0.40860215053763443
-ccsu,Central Connecticut State University,2016,complete,96,33,0.34375
-ccsu,Central Connecticut State University,2017,complete,143,43,0.3006993006993007
-ccsu,Central Connecticut State University,2018,complete,122,49,0.4016393442622951
-ccsu,Central Connecticut State University,2019,complete,113,50,0.4424778761061947
-ccsu,Central Connecticut State University,2020,complete,121,60,0.49586776859504134
+bridgeport,University of Bridgeport,2026,incomplete,75,66,0.88
+ccsu,Central Connecticut State University,2015,complete,93,39,0.41935483870967744
+ccsu,Central Connecticut State University,2016,complete,97,34,0.35051546391752575
+ccsu,Central Connecticut State University,2017,complete,139,46,0.33093525179856115
+ccsu,Central Connecticut State University,2018,complete,122,51,0.4180327868852459
+ccsu,Central Connecticut State University,2019,complete,109,46,0.42201834862385323
+ccsu,Central Connecticut State University,2020,complete,119,58,0.48739495798319327
 ccsu,Central Connecticut State University,2021,complete,144,73,0.5069444444444444
-ccsu,Central Connecticut State University,2022,complete,143,80,0.5594405594405595
-ccsu,Central Connecticut State University,2023,complete,136,77,0.5661764705882353
-ccsu,Central Connecticut State University,2024,complete,137,74,0.5401459854014599
-ccsu,Central Connecticut State University,2025,complete,154,86,0.5584415584415584
-ccsu,Central Connecticut State University,2026,incomplete,127,78,0.6141732283464567
-conncoll,Connecticut College,2015,complete,46,22,0.4782608695652174
-conncoll,Connecticut College,2016,complete,66,27,0.4090909090909091
-conncoll,Connecticut College,2017,complete,64,30,0.46875
-conncoll,Connecticut College,2018,complete,68,40,0.5882352941176471
-conncoll,Connecticut College,2019,complete,70,31,0.44285714285714284
-conncoll,Connecticut College,2020,complete,77,39,0.5064935064935064
-conncoll,Connecticut College,2021,complete,67,32,0.47761194029850745
-conncoll,Connecticut College,2022,complete,59,31,0.5254237288135594
-conncoll,Connecticut College,2023,complete,68,45,0.6617647058823529
+ccsu,Central Connecticut State University,2022,complete,141,78,0.5531914893617021
+ccsu,Central Connecticut State University,2023,complete,133,73,0.5488721804511278
+ccsu,Central Connecticut State University,2024,complete,136,73,0.5367647058823529
+ccsu,Central Connecticut State University,2025,complete,150,82,0.5466666666666666
+ccsu,Central Connecticut State University,2026,incomplete,133,81,0.6090225563909775
+conncoll,Connecticut College,2015,complete,47,24,0.5106382978723404
+conncoll,Connecticut College,2016,complete,65,29,0.4461538461538462
+conncoll,Connecticut College,2017,complete,69,37,0.5362318840579711
+conncoll,Connecticut College,2018,complete,70,42,0.6
+conncoll,Connecticut College,2019,complete,69,31,0.4492753623188406
+conncoll,Connecticut College,2020,complete,76,39,0.5131578947368421
+conncoll,Connecticut College,2021,complete,66,31,0.4696969696969697
+conncoll,Connecticut College,2022,complete,57,29,0.5087719298245614
+conncoll,Connecticut College,2023,complete,69,45,0.6521739130434783
 conncoll,Connecticut College,2024,complete,49,33,0.673469387755102
-conncoll,Connecticut College,2025,complete,56,38,0.6785714285714286
-conncoll,Connecticut College,2026,incomplete,41,26,0.6341463414634146
-ecsu,Eastern Connecticut State University,2015,complete,46,13,0.2826086956521739
+conncoll,Connecticut College,2025,complete,53,37,0.6981132075471698
+conncoll,Connecticut College,2026,incomplete,42,25,0.5952380952380952
+ecsu,Eastern Connecticut State University,2015,complete,46,14,0.30434782608695654
 ecsu,Eastern Connecticut State University,2016,complete,52,21,0.40384615384615385
-ecsu,Eastern Connecticut State University,2017,complete,44,17,0.38636363636363635
-ecsu,Eastern Connecticut State University,2018,complete,65,42,0.6461538461538462
-ecsu,Eastern Connecticut State University,2019,complete,52,29,0.5576923076923077
-ecsu,Eastern Connecticut State University,2020,complete,60,32,0.5333333333333333
-ecsu,Eastern Connecticut State University,2021,complete,66,37,0.5606060606060606
-ecsu,Eastern Connecticut State University,2022,complete,57,27,0.47368421052631576
-ecsu,Eastern Connecticut State University,2023,complete,49,31,0.6326530612244898
-ecsu,Eastern Connecticut State University,2024,complete,37,20,0.5405405405405406
-ecsu,Eastern Connecticut State University,2025,complete,49,29,0.5918367346938775
+ecsu,Eastern Connecticut State University,2017,complete,43,16,0.37209302325581395
+ecsu,Eastern Connecticut State University,2018,complete,63,42,0.6666666666666666
+ecsu,Eastern Connecticut State University,2019,complete,51,30,0.5882352941176471
+ecsu,Eastern Connecticut State University,2020,complete,57,30,0.5263157894736842
+ecsu,Eastern Connecticut State University,2021,complete,65,38,0.5846153846153846
+ecsu,Eastern Connecticut State University,2022,complete,59,29,0.4915254237288136
+ecsu,Eastern Connecticut State University,2023,complete,48,30,0.625
+ecsu,Eastern Connecticut State University,2024,complete,37,21,0.5675675675675675
+ecsu,Eastern Connecticut State University,2025,complete,47,28,0.5957446808510638
 ecsu,Eastern Connecticut State University,2026,incomplete,50,26,0.52
-fairfield,Fairfield University,2015,complete,171,102,0.5964912280701754
-fairfield,Fairfield University,2016,complete,142,82,0.5774647887323944
-fairfield,Fairfield University,2017,complete,214,146,0.6822429906542056
-fairfield,Fairfield University,2018,complete,148,85,0.5743243243243243
-fairfield,Fairfield University,2019,complete,141,59,0.41843971631205673
-fairfield,Fairfield University,2020,complete,149,69,0.46308724832214765
-fairfield,Fairfield University,2021,complete,154,75,0.487012987012987
+fairfield,Fairfield University,2015,complete,173,107,0.6184971098265896
+fairfield,Fairfield University,2016,complete,143,83,0.5804195804195804
+fairfield,Fairfield University,2017,complete,212,146,0.6886792452830188
+fairfield,Fairfield University,2018,complete,147,90,0.6122448979591837
+fairfield,Fairfield University,2019,complete,141,64,0.45390070921985815
+fairfield,Fairfield University,2020,complete,145,69,0.47586206896551725
+fairfield,Fairfield University,2021,complete,153,74,0.48366013071895425
 fairfield,Fairfield University,2022,complete,142,68,0.4788732394366197
-fairfield,Fairfield University,2023,complete,141,86,0.6099290780141844
-fairfield,Fairfield University,2024,complete,166,101,0.608433734939759
-fairfield,Fairfield University,2025,complete,191,116,0.6073298429319371
-fairfield,Fairfield University,2026,incomplete,166,98,0.5903614457831325
-hartford,University of Hartford,2015,complete,81,34,0.41975308641975306
-hartford,University of Hartford,2016,complete,119,47,0.3949579831932773
-hartford,University of Hartford,2017,complete,103,42,0.4077669902912621
-hartford,University of Hartford,2018,complete,111,41,0.36936936936936937
-hartford,University of Hartford,2019,complete,101,50,0.49504950495049505
-hartford,University of Hartford,2020,complete,135,61,0.45185185185185184
-hartford,University of Hartford,2021,complete,111,54,0.4864864864864865
+fairfield,Fairfield University,2023,complete,140,82,0.5857142857142857
+fairfield,Fairfield University,2024,complete,165,97,0.5878787878787879
+fairfield,Fairfield University,2025,complete,189,113,0.5978835978835979
+fairfield,Fairfield University,2026,incomplete,168,99,0.5892857142857143
+hartford,University of Hartford,2015,complete,82,36,0.43902439024390244
+hartford,University of Hartford,2016,complete,112,46,0.4107142857142857
+hartford,University of Hartford,2017,complete,100,41,0.41
+hartford,University of Hartford,2018,complete,110,41,0.37272727272727274
+hartford,University of Hartford,2019,complete,98,46,0.46938775510204084
+hartford,University of Hartford,2020,complete,133,62,0.46616541353383456
+hartford,University of Hartford,2021,complete,112,55,0.49107142857142855
 hartford,University of Hartford,2022,complete,114,69,0.6052631578947368
-hartford,University of Hartford,2023,complete,93,59,0.6344086021505376
-hartford,University of Hartford,2024,complete,123,69,0.5609756097560976
-hartford,University of Hartford,2025,complete,114,66,0.5789473684210527
-hartford,University of Hartford,2026,incomplete,110,63,0.5727272727272728
-newhaven,University of New Haven,2015,complete,100,47,0.47
-newhaven,University of New Haven,2016,complete,115,64,0.5565217391304348
-newhaven,University of New Haven,2017,complete,106,53,0.5
-newhaven,University of New Haven,2018,complete,109,57,0.5229357798165137
-newhaven,University of New Haven,2019,complete,164,83,0.5060975609756098
-newhaven,University of New Haven,2020,complete,128,65,0.5078125
-newhaven,University of New Haven,2021,complete,147,82,0.5578231292517006
-newhaven,University of New Haven,2022,complete,171,92,0.5380116959064327
-newhaven,University of New Haven,2023,complete,208,149,0.7163461538461539
-newhaven,University of New Haven,2024,complete,280,229,0.8178571428571428
-newhaven,University of New Haven,2025,complete,369,309,0.8373983739837398
-newhaven,University of New Haven,2026,incomplete,310,226,0.7290322580645161
-quinnipiac,Quinnipiac University,2015,complete,164,68,0.4146341463414634
-quinnipiac,Quinnipiac University,2016,complete,150,50,0.3333333333333333
-quinnipiac,Quinnipiac University,2017,complete,161,69,0.42857142857142855
-quinnipiac,Quinnipiac University,2018,complete,176,71,0.4034090909090909
-quinnipiac,Quinnipiac University,2019,complete,230,92,0.4
-quinnipiac,Quinnipiac University,2020,complete,228,109,0.4780701754385965
-quinnipiac,Quinnipiac University,2021,complete,255,144,0.5647058823529412
-quinnipiac,Quinnipiac University,2022,complete,217,124,0.5714285714285714
-quinnipiac,Quinnipiac University,2023,complete,237,128,0.540084388185654
-quinnipiac,Quinnipiac University,2024,complete,294,169,0.5748299319727891
-quinnipiac,Quinnipiac University,2025,complete,332,219,0.6596385542168675
-quinnipiac,Quinnipiac University,2026,incomplete,289,184,0.6366782006920415
-sacredheart,Sacred Heart University,2015,complete,84,19,0.2261904761904762
-sacredheart,Sacred Heart University,2016,complete,88,25,0.2840909090909091
-sacredheart,Sacred Heart University,2017,complete,94,25,0.26595744680851063
+hartford,University of Hartford,2023,complete,93,60,0.6451612903225806
+hartford,University of Hartford,2024,complete,121,70,0.5785123966942148
+hartford,University of Hartford,2025,complete,112,64,0.5714285714285714
+hartford,University of Hartford,2026,incomplete,112,67,0.5982142857142857
+newhaven,University of New Haven,2015,complete,99,47,0.47474747474747475
+newhaven,University of New Haven,2016,complete,115,63,0.5478260869565217
+newhaven,University of New Haven,2017,complete,105,52,0.49523809523809526
+newhaven,University of New Haven,2018,complete,109,59,0.5412844036697247
+newhaven,University of New Haven,2019,complete,163,84,0.5153374233128835
+newhaven,University of New Haven,2020,complete,128,64,0.5
+newhaven,University of New Haven,2021,complete,145,84,0.5793103448275863
+newhaven,University of New Haven,2022,complete,169,91,0.5384615384615384
+newhaven,University of New Haven,2023,complete,209,147,0.7033492822966507
+newhaven,University of New Haven,2024,complete,281,227,0.8078291814946619
+newhaven,University of New Haven,2025,complete,371,308,0.8301886792452831
+newhaven,University of New Haven,2026,incomplete,317,228,0.7192429022082019
+quinnipiac,Quinnipiac University,2015,complete,160,70,0.4375
+quinnipiac,Quinnipiac University,2016,complete,137,50,0.36496350364963503
+quinnipiac,Quinnipiac University,2017,complete,152,67,0.4407894736842105
+quinnipiac,Quinnipiac University,2018,complete,166,70,0.42168674698795183
+quinnipiac,Quinnipiac University,2019,complete,224,94,0.41964285714285715
+quinnipiac,Quinnipiac University,2020,complete,213,107,0.5023474178403756
+quinnipiac,Quinnipiac University,2021,complete,241,138,0.5726141078838174
+quinnipiac,Quinnipiac University,2022,complete,214,124,0.5794392523364486
+quinnipiac,Quinnipiac University,2023,complete,227,123,0.5418502202643172
+quinnipiac,Quinnipiac University,2024,complete,276,164,0.5942028985507246
+quinnipiac,Quinnipiac University,2025,complete,321,209,0.6510903426791277
+quinnipiac,Quinnipiac University,2026,incomplete,280,187,0.6678571428571428
+sacredheart,Sacred Heart University,2015,complete,82,19,0.23170731707317074
+sacredheart,Sacred Heart University,2016,complete,86,26,0.3023255813953488
+sacredheart,Sacred Heart University,2017,complete,93,25,0.26881720430107525
 sacredheart,Sacred Heart University,2018,complete,101,35,0.3465346534653465
-sacredheart,Sacred Heart University,2019,complete,84,32,0.38095238095238093
-sacredheart,Sacred Heart University,2020,complete,134,54,0.40298507462686567
-sacredheart,Sacred Heart University,2021,complete,133,62,0.46616541353383456
-sacredheart,Sacred Heart University,2022,complete,124,58,0.46774193548387094
-sacredheart,Sacred Heart University,2023,complete,122,57,0.4672131147540984
-sacredheart,Sacred Heart University,2024,complete,178,107,0.601123595505618
-sacredheart,Sacred Heart University,2025,complete,205,127,0.6195121951219512
-sacredheart,Sacred Heart University,2026,incomplete,159,85,0.5345911949685535
-scsu,Southern Connecticut State University,2015,complete,114,55,0.4824561403508772
-scsu,Southern Connecticut State University,2016,complete,119,52,0.4369747899159664
-scsu,Southern Connecticut State University,2017,complete,155,70,0.45161290322580644
-scsu,Southern Connecticut State University,2018,complete,126,66,0.5238095238095238
-scsu,Southern Connecticut State University,2019,complete,155,86,0.5548387096774193
-scsu,Southern Connecticut State University,2020,complete,149,79,0.5302013422818792
-scsu,Southern Connecticut State University,2021,complete,186,108,0.5806451612903226
-scsu,Southern Connecticut State University,2022,complete,171,101,0.5906432748538012
-scsu,Southern Connecticut State University,2023,complete,162,104,0.6419753086419753
-scsu,Southern Connecticut State University,2024,complete,154,89,0.577922077922078
-scsu,Southern Connecticut State University,2025,complete,169,92,0.5443786982248521
-scsu,Southern Connecticut State University,2026,incomplete,141,79,0.5602836879432624
-statewide,Connecticut (all 17 institutions),2015,complete,12711,7618,0.5993234206592715
-statewide,Connecticut (all 17 institutions),2016,complete,13324,8229,0.6176073251275893
-statewide,Connecticut (all 17 institutions),2017,complete,13604,8405,0.6178329902969715
-statewide,Connecticut (all 17 institutions),2018,complete,13938,8789,0.6305782752188263
-statewide,Connecticut (all 17 institutions),2019,complete,14806,9630,0.6504119951371066
-statewide,Connecticut (all 17 institutions),2020,complete,17069,11487,0.6729743980315191
-statewide,Connecticut (all 17 institutions),2021,complete,17336,11977,0.6908744808491002
-statewide,Connecticut (all 17 institutions),2022,complete,16805,12056,0.717405534067242
-statewide,Connecticut (all 17 institutions),2023,complete,17025,12605,0.7403817914831131
-statewide,Connecticut (all 17 institutions),2024,complete,18191,13245,0.7281073058105657
-statewide,Connecticut (all 17 institutions),2025,complete,19251,13673,0.7102488182432082
-statewide,Connecticut (all 17 institutions),2026,incomplete,17987,12033,0.6689831545004725
-statewide_no_yale,Connecticut without Yale,2015,complete,4769,2408,0.504927657789893
-statewide_no_yale,Connecticut without Yale,2016,complete,5016,2589,0.5161483253588517
-statewide_no_yale,Connecticut without Yale,2017,complete,5073,2714,0.5349891582889809
-statewide_no_yale,Connecticut without Yale,2018,complete,5191,2881,0.554999036794452
-statewide_no_yale,Connecticut without Yale,2019,complete,5429,3150,0.5802173512617425
-statewide_no_yale,Connecticut without Yale,2020,complete,6071,3642,0.5999011694943173
-statewide_no_yale,Connecticut without Yale,2021,complete,6177,3795,0.6143759106362312
-statewide_no_yale,Connecticut without Yale,2022,complete,5825,3693,0.6339914163090129
-statewide_no_yale,Connecticut without Yale,2023,complete,5837,3960,0.6784307007024156
-statewide_no_yale,Connecticut without Yale,2024,complete,6225,4155,0.6674698795180722
-statewide_no_yale,Connecticut without Yale,2025,complete,6611,4320,0.6534563606111027
-statewide_no_yale,Connecticut without Yale,2026,incomplete,6133,3810,0.6212294146421001
-trinity,Trinity College,2015,complete,68,39,0.5735294117647058
-trinity,Trinity College,2016,complete,76,44,0.5789473684210527
-trinity,Trinity College,2017,complete,79,46,0.5822784810126582
-trinity,Trinity College,2018,complete,66,43,0.6515151515151515
-trinity,Trinity College,2019,complete,79,47,0.5949367088607594
-trinity,Trinity College,2020,complete,62,32,0.5161290322580645
-trinity,Trinity College,2021,complete,81,43,0.5308641975308642
-trinity,Trinity College,2022,complete,80,45,0.5625
-trinity,Trinity College,2023,complete,87,63,0.7241379310344828
-trinity,Trinity College,2024,complete,89,58,0.651685393258427
-trinity,Trinity College,2025,complete,91,57,0.6263736263736264
-trinity,Trinity College,2026,incomplete,60,37,0.6166666666666667
-uconn,University of Connecticut (incl. UConn Health),2015,complete,3549,1814,0.5111298957452803
-uconn,University of Connecticut (incl. UConn Health),2016,complete,3632,1909,0.5256057268722467
-uconn,University of Connecticut (incl. UConn Health),2017,complete,3637,1997,0.5490789111905416
-uconn,University of Connecticut (incl. UConn Health),2018,complete,3785,2134,0.5638044914134742
-uconn,University of Connecticut (incl. UConn Health),2019,complete,3931,2386,0.6069702365810227
-uconn,University of Connecticut (incl. UConn Health),2020,complete,4531,2851,0.629220922533657
-uconn,University of Connecticut (incl. UConn Health),2021,complete,4528,2867,0.6331713780918727
-uconn,University of Connecticut (incl. UConn Health),2022,complete,4312,2810,0.6516697588126159
-uconn,University of Connecticut (incl. UConn Health),2023,complete,4305,2977,0.6915214866434378
-uconn,University of Connecticut (incl. UConn Health),2024,complete,4472,3000,0.6708407871198568
-uconn,University of Connecticut (incl. UConn Health),2025,complete,4620,2955,0.6396103896103896
-uconn,University of Connecticut (incl. UConn Health),2026,incomplete,4372,2643,0.6045288197621226
-uscga,United States Coast Guard Academy,2015,complete,12,6,0.5
+sacredheart,Sacred Heart University,2019,complete,82,31,0.3780487804878049
+sacredheart,Sacred Heart University,2020,complete,128,48,0.375
+sacredheart,Sacred Heart University,2021,complete,131,61,0.46564885496183206
+sacredheart,Sacred Heart University,2022,complete,126,60,0.47619047619047616
+sacredheart,Sacred Heart University,2023,complete,121,58,0.4793388429752066
+sacredheart,Sacred Heart University,2024,complete,171,99,0.5789473684210527
+sacredheart,Sacred Heart University,2025,complete,197,120,0.6091370558375635
+sacredheart,Sacred Heart University,2026,incomplete,162,88,0.5432098765432098
+scsu,Southern Connecticut State University,2015,complete,114,56,0.49122807017543857
+scsu,Southern Connecticut State University,2016,complete,120,53,0.44166666666666665
+scsu,Southern Connecticut State University,2017,complete,154,71,0.461038961038961
+scsu,Southern Connecticut State University,2018,complete,125,67,0.536
+scsu,Southern Connecticut State University,2019,complete,153,86,0.5620915032679739
+scsu,Southern Connecticut State University,2020,complete,149,78,0.5234899328859061
+scsu,Southern Connecticut State University,2021,complete,188,109,0.5797872340425532
+scsu,Southern Connecticut State University,2022,complete,168,99,0.5892857142857143
+scsu,Southern Connecticut State University,2023,complete,158,98,0.620253164556962
+scsu,Southern Connecticut State University,2024,complete,153,87,0.5686274509803921
+scsu,Southern Connecticut State University,2025,complete,169,93,0.5502958579881657
+scsu,Southern Connecticut State University,2026,incomplete,149,87,0.5838926174496645
+statewide,Connecticut (all 17 institutions),2015,complete,12281,7458,0.6072795374969465
+statewide,Connecticut (all 17 institutions),2016,complete,12762,7980,0.6252938410907382
+statewide,Connecticut (all 17 institutions),2017,complete,12940,8148,0.6296754250386398
+statewide,Connecticut (all 17 institutions),2018,complete,13313,8486,0.6374220686546984
+statewide,Connecticut (all 17 institutions),2019,complete,14024,9246,0.6592983456930975
+statewide,Connecticut (all 17 institutions),2020,complete,16313,11077,0.6790289952798382
+statewide,Connecticut (all 17 institutions),2021,complete,16692,11671,0.6991972202252577
+statewide,Connecticut (all 17 institutions),2022,complete,16100,11725,0.7282608695652174
+statewide,Connecticut (all 17 institutions),2023,complete,16193,12061,0.7448280121039955
+statewide,Connecticut (all 17 institutions),2024,complete,17254,12664,0.733974730497276
+statewide,Connecticut (all 17 institutions),2025,complete,18181,13114,0.7213024586106375
+statewide,Connecticut (all 17 institutions),2026,incomplete,17663,12236,0.692747551378588
+statewide_no_yale,Connecticut without Yale,2015,complete,4663,2395,0.5136178425906069
+statewide_no_yale,Connecticut without Yale,2016,complete,4845,2552,0.5267285861713106
+statewide_no_yale,Connecticut without Yale,2017,complete,4933,2681,0.5434826677478208
+statewide_no_yale,Connecticut without Yale,2018,complete,5057,2838,0.5612022938501088
+statewide_no_yale,Connecticut without Yale,2019,complete,5209,3058,0.587060856210405
+statewide_no_yale,Connecticut without Yale,2020,complete,5864,3535,0.602830832196453
+statewide_no_yale,Connecticut without Yale,2021,complete,6048,3731,0.6168981481481481
+statewide_no_yale,Connecticut without Yale,2022,complete,5672,3626,0.639280677009873
+statewide_no_yale,Connecticut without Yale,2023,complete,5660,3811,0.6733215547703181
+statewide_no_yale,Connecticut without Yale,2024,complete,5996,3984,0.6644429619746498
+statewide_no_yale,Connecticut without Yale,2025,complete,6358,4193,0.6594841145014155
+statewide_no_yale,Connecticut without Yale,2026,incomplete,6116,3906,0.6386527141922825
+trinity,Trinity College,2015,complete,65,36,0.5538461538461539
+trinity,Trinity College,2016,complete,75,43,0.5733333333333334
+trinity,Trinity College,2017,complete,79,47,0.5949367088607594
+trinity,Trinity College,2018,complete,65,42,0.6461538461538462
+trinity,Trinity College,2019,complete,78,48,0.6153846153846154
+trinity,Trinity College,2020,complete,61,32,0.5245901639344263
+trinity,Trinity College,2021,complete,80,43,0.5375
+trinity,Trinity College,2022,complete,79,45,0.569620253164557
+trinity,Trinity College,2023,complete,88,65,0.7386363636363636
+trinity,Trinity College,2024,complete,90,59,0.6555555555555556
+trinity,Trinity College,2025,complete,91,56,0.6153846153846154
+trinity,Trinity College,2026,incomplete,63,39,0.6190476190476191
+uconn,University of Connecticut (incl. UConn Health),2015,complete,3451,1788,0.5181106925528832
+uconn,University of Connecticut (incl. UConn Health),2016,complete,3484,1872,0.5373134328358209
+uconn,University of Connecticut (incl. UConn Health),2017,complete,3518,1958,0.5565662308129619
+uconn,University of Connecticut (incl. UConn Health),2018,complete,3671,2085,0.5679651321165895
+uconn,University of Connecticut (incl. UConn Health),2019,complete,3738,2295,0.6139646869983949
+uconn,University of Connecticut (incl. UConn Health),2020,complete,4356,2756,0.6326905417814509
+uconn,University of Connecticut (incl. UConn Health),2021,complete,4417,2805,0.635046411591578
+uconn,University of Connecticut (incl. UConn Health),2022,complete,4173,2750,0.6589983225497245
+uconn,University of Connecticut (incl. UConn Health),2023,complete,4145,2854,0.68854041013269
+uconn,University of Connecticut (incl. UConn Health),2024,complete,4269,2856,0.6690091356289529
+uconn,University of Connecticut (incl. UConn Health),2025,complete,4391,2852,0.6495103621043042
+uconn,University of Connecticut (incl. UConn Health),2026,incomplete,4320,2698,0.624537037037037
+uscga,United States Coast Guard Academy,2015,complete,13,7,0.5384615384615384
 uscga,United States Coast Guard Academy,2016,complete,19,11,0.5789473684210527
-uscga,United States Coast Guard Academy,2017,complete,19,10,0.5263157894736842
+uscga,United States Coast Guard Academy,2017,complete,18,11,0.6111111111111112
 uscga,United States Coast Guard Academy,2018,complete,17,11,0.6470588235294118
-uscga,United States Coast Guard Academy,2019,complete,23,10,0.43478260869565216
+uscga,United States Coast Guard Academy,2019,complete,23,12,0.5217391304347826
 uscga,United States Coast Guard Academy,2020,complete,17,12,0.7058823529411765
 uscga,United States Coast Guard Academy,2021,complete,13,9,0.6923076923076923
-uscga,United States Coast Guard Academy,2022,complete,18,12,0.6666666666666666
+uscga,United States Coast Guard Academy,2022,complete,17,11,0.6470588235294118
 uscga,United States Coast Guard Academy,2023,complete,13,6,0.46153846153846156
-uscga,United States Coast Guard Academy,2024,complete,26,20,0.7692307692307693
+uscga,United States Coast Guard Academy,2024,complete,27,21,0.7777777777777778
 uscga,United States Coast Guard Academy,2025,complete,15,9,0.6
 uscga,United States Coast Guard Academy,2026,incomplete,17,12,0.7058823529411765
-usj,University of Saint Joseph,2015,complete,37,17,0.4594594594594595
-usj,University of Saint Joseph,2016,complete,46,22,0.4782608695652174
-usj,University of Saint Joseph,2017,complete,51,22,0.43137254901960786
-usj,University of Saint Joseph,2018,complete,55,26,0.4727272727272727
-usj,University of Saint Joseph,2019,complete,49,26,0.5306122448979592
-usj,University of Saint Joseph,2020,complete,49,29,0.5918367346938775
-usj,University of Saint Joseph,2021,complete,52,24,0.46153846153846156
-usj,University of Saint Joseph,2022,complete,31,17,0.5483870967741935
-usj,University of Saint Joseph,2023,complete,48,27,0.5625
-usj,University of Saint Joseph,2024,complete,55,36,0.6545454545454545
-usj,University of Saint Joseph,2025,complete,36,22,0.6111111111111112
-usj,University of Saint Joseph,2026,incomplete,40,25,0.625
+usj,University of Saint Joseph,2015,complete,36,17,0.4722222222222222
+usj,University of Saint Joseph,2016,complete,41,18,0.43902439024390244
+usj,University of Saint Joseph,2017,complete,49,22,0.4489795918367347
+usj,University of Saint Joseph,2018,complete,53,25,0.4716981132075472
+usj,University of Saint Joseph,2019,complete,45,23,0.5111111111111111
+usj,University of Saint Joseph,2020,complete,45,25,0.5555555555555556
+usj,University of Saint Joseph,2021,complete,51,24,0.47058823529411764
+usj,University of Saint Joseph,2022,complete,30,16,0.5333333333333333
+usj,University of Saint Joseph,2023,complete,45,25,0.5555555555555556
+usj,University of Saint Joseph,2024,complete,52,34,0.6538461538461539
+usj,University of Saint Joseph,2025,complete,35,21,0.6
+usj,University of Saint Joseph,2026,incomplete,42,28,0.6666666666666666
 wcsu,Western Connecticut State University,2015,complete,26,10,0.38461538461538464
-wcsu,Western Connecticut State University,2016,complete,39,12,0.3076923076923077
-wcsu,Western Connecticut State University,2017,complete,41,19,0.4634146341463415
+wcsu,Western Connecticut State University,2016,complete,38,11,0.2894736842105263
+wcsu,Western Connecticut State University,2017,complete,42,20,0.47619047619047616
 wcsu,Western Connecticut State University,2018,complete,31,15,0.4838709677419355
-wcsu,Western Connecticut State University,2019,complete,50,17,0.34
-wcsu,Western Connecticut State University,2020,complete,45,25,0.5555555555555556
-wcsu,Western Connecticut State University,2021,complete,59,37,0.6271186440677966
-wcsu,Western Connecticut State University,2022,complete,32,19,0.59375
+wcsu,Western Connecticut State University,2019,complete,48,15,0.3125
+wcsu,Western Connecticut State University,2020,complete,45,26,0.5777777777777777
+wcsu,Western Connecticut State University,2021,complete,60,38,0.6333333333333333
+wcsu,Western Connecticut State University,2022,complete,31,18,0.5806451612903226
 wcsu,Western Connecticut State University,2023,complete,33,22,0.6666666666666666
 wcsu,Western Connecticut State University,2024,complete,40,26,0.65
-wcsu,Western Connecticut State University,2025,complete,25,14,0.56
-wcsu,Western Connecticut State University,2026,incomplete,39,30,0.7692307692307693
-wesleyan,Wesleyan University,2015,complete,219,145,0.6621004566210046
+wcsu,Western Connecticut State University,2025,complete,26,15,0.5769230769230769
+wcsu,Western Connecticut State University,2026,incomplete,40,28,0.7
+wesleyan,Wesleyan University,2015,complete,217,146,0.6728110599078341
 wesleyan,Wesleyan University,2016,complete,270,170,0.6296296296296297
-wesleyan,Wesleyan University,2017,complete,229,149,0.6506550218340611
-wesleyan,Wesleyan University,2018,complete,238,150,0.6302521008403361
-wesleyan,Wesleyan University,2019,complete,256,170,0.6640625
+wesleyan,Wesleyan University,2017,complete,225,147,0.6533333333333333
+wesleyan,Wesleyan University,2018,complete,235,147,0.625531914893617
+wesleyan,Wesleyan University,2019,complete,250,166,0.664
 wesleyan,Wesleyan University,2020,complete,277,179,0.6462093862815884
-wesleyan,Wesleyan University,2021,complete,277,194,0.7003610108303249
-wesleyan,Wesleyan University,2022,complete,236,176,0.7457627118644068
-wesleyan,Wesleyan University,2023,complete,235,173,0.7361702127659574
-wesleyan,Wesleyan University,2024,complete,227,174,0.7665198237885462
-wesleyan,Wesleyan University,2025,complete,259,198,0.7644787644787645
-wesleyan,Wesleyan University,2026,incomplete,288,224,0.7777777777777778
-yale,Yale University,2015,complete,8141,5344,0.6564304139540597
-yale,Yale University,2016,complete,8511,5778,0.6788861473387381
-yale,Yale University,2017,complete,8779,5859,0.6673880852033262
-yale,Yale University,2018,complete,8981,6066,0.6754258991203652
-yale,Yale University,2019,complete,9650,6678,0.692020725388601
-yale,Yale University,2020,complete,11291,8036,0.7117172969621822
-yale,Yale University,2021,complete,11458,8383,0.7316285564670972
-yale,Yale University,2022,complete,11331,8624,0.7610978730915189
-yale,Yale University,2023,complete,11565,8926,0.7718115002161695
-yale,Yale University,2024,complete,12367,9382,0.7586318428074715
-yale,Yale University,2025,complete,13043,9648,0.7397071225944951
-yale,Yale University,2026,incomplete,12237,8476,0.6926534281278091
+wesleyan,Wesleyan University,2021,complete,278,197,0.7086330935251799
+wesleyan,Wesleyan University,2022,complete,234,176,0.7521367521367521
+wesleyan,Wesleyan University,2023,complete,234,166,0.7094017094017094
+wesleyan,Wesleyan University,2024,complete,227,166,0.7312775330396476
+wesleyan,Wesleyan University,2025,complete,260,198,0.7615384615384615
+wesleyan,Wesleyan University,2026,incomplete,301,236,0.7840531561461794
+yale,Yale University,2015,complete,7813,5194,0.6647894534749776
+yale,Yale University,2016,complete,8117,5562,0.685228532709129
+yale,Yale University,2017,complete,8239,5629,0.6832139822794029
+yale,Yale University,2018,complete,8483,5801,0.6838382647648238
+yale,Yale University,2019,complete,9077,6377,0.7025448936873416
+yale,Yale University,2020,complete,10730,7729,0.7203168685927307
+yale,Yale University,2021,complete,10939,8139,0.7440351037571991
+yale,Yale University,2022,complete,10769,8354,0.775745194539883
+yale,Yale University,2023,complete,10890,8518,0.7821854912764004
+yale,Yale University,2024,complete,11638,8961,0.7699776593916481
+yale,Yale University,2025,complete,12215,9208,0.7538272615636512
+yale,Yale University,2026,incomplete,11927,8591,0.7202984824348118

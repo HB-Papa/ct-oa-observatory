@@ -1,20 +1,20 @@
 entity,entity_name,works,free_to_read,free_to_read_share
-bridgeport,University of Bridgeport,760,602,0.7921052631578948
-ccsu,Central Connecticut State University,1402,663,0.47289586305278175
-conncoll,Connecticut College,690,368,0.5333333333333333
-ecsu,Eastern Connecticut State University,577,298,0.5164644714038128
-fairfield,Fairfield University,1759,989,0.5622512791358727
-hartford,University of Hartford,1205,592,0.4912863070539419
-newhaven,University of New Haven,1897,1230,0.6483921982076963
-quinnipiac,Quinnipiac University,2444,1243,0.5085924713584288
-sacredheart,Sacred Heart University,1347,601,0.4461766889383816
-scsu,Southern Connecticut State University,1660,902,0.5433734939759036
-statewide,Connecticut (all 17 institutions),174060,117714,0.6762840399862117
-statewide_no_yale,Connecticut without Yale,62224,37307,0.599559655438416
-trinity,Trinity College,858,517,0.6025641025641025
-uconn,University of Connecticut (incl. UConn Health),45302,27700,0.6114520330228246
-uscga,United States Coast Guard Academy,192,116,0.6041666666666666
-usj,University of Saint Joseph,509,268,0.5265225933202358
-wcsu,Western Connecticut State University,421,216,0.5130641330166271
-wesleyan,Wesleyan University,2723,1878,0.689680499449137
-yale,Yale University,115117,82724,0.7186080248790361
+bridgeport,University of Bridgeport,759,600,0.7905138339920948
+ccsu,Central Connecticut State University,1383,653,0.47216196673897326
+conncoll,Connecticut College,690,377,0.5463768115942029
+ecsu,Eastern Connecticut State University,568,299,0.5264084507042254
+fairfield,Fairfield University,1750,993,0.5674285714285714
+hartford,University of Hartford,1187,590,0.4970513900589722
+newhaven,University of New Haven,1894,1226,0.6473072861668426
+quinnipiac,Quinnipiac University,2331,1216,0.5216645216645217
+sacredheart,Sacred Heart University,1318,582,0.44157814871016693
+scsu,Southern Connecticut State University,1651,897,0.5433070866141733
+statewide,Connecticut (all 17 institutions),166053,113630,0.6842995910944096
+statewide_no_yale,Connecticut without Yale,60305,36404,0.6036647044192024
+trinity,Trinity College,851,516,0.6063454759106933
+uconn,University of Connecticut (incl. UConn Health),43613,26871,0.6161236328617614
+uscga,United States Coast Guard Academy,192,120,0.625
+usj,University of Saint Joseph,482,250,0.5186721991701245
+wcsu,Western Connecticut State University,420,216,0.5142857142857142
+wesleyan,Wesleyan University,2707,1858,0.6863686738086443
+yale,Yale University,108910,79472,0.7297034248462033

@@ -1,11 +1,11 @@
 field,share_missing
-doi,1.6%
+doi,1.8%
 oa_status,0.0%
 primary_topic,0.1%
 source (journal or repository),0.3%
-publisher,1.7%
+publisher,1.8%
 language,0.0%
-corresponding_institution_ids (empty),17.2%
+corresponding_institution_ids (empty),14.6%
 apc_list (all works),30.5%
-apc_list (gold + hybrid works),12.2%
-apc_paid (all works),72.8%
+apc_list (gold + hybrid works),12.1%
+apc_paid (all works),71.3%

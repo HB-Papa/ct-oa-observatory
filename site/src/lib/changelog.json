@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-08",
+    "snapshot": "2026-12-08",
+    "title": "Monthly data refresh",
+    "items": [
+      "Figures now use OpenAlex data downloaded on 2026-12-08.",
+      "Statewide share free to read, 2015 to 2025: 68.4% (was 67.6%). Articles counted: 166,053 (was 174,060).",
+      "Without Yale: 60.4% (was 60.0%).",
+      "Approved by Chris on 2026-12-07. OpenAlex introduced a conference-abstract work type in late November 2026 and reclassified about 5% of records it had typed as articles. A check of 500 previously counted articles found 25 now typed as conference abstracts. The project already excludes meeting abstracts."
+    ]
+  },
+  {
     "date": "2026-11-24",
     "snapshot": "2026-11-24",
     "title": "Monthly data refresh",

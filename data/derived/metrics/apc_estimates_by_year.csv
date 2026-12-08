@@ -1,173 +1,173 @@
 entity,entity_name,publication_year,period,paid_oa_works,works_with_list_price,estimated_usd,works_without_list_price,method
-bridgeport,University of Bridgeport,2015,complete,17,14,35260.0,3,upper_bound_all_authors
-bridgeport,University of Bridgeport,2016,complete,17,14,30030.0,3,upper_bound_all_authors
-bridgeport,University of Bridgeport,2017,complete,30,27,65870.0,3,upper_bound_all_authors
-bridgeport,University of Bridgeport,2018,complete,44,36,84612.0,8,upper_bound_all_authors
+bridgeport,University of Bridgeport,2015,complete,17,14,35520.0,3,upper_bound_all_authors
+bridgeport,University of Bridgeport,2016,complete,19,15,31148.0,4,upper_bound_all_authors
+bridgeport,University of Bridgeport,2017,complete,30,27,66390.0,3,upper_bound_all_authors
+bridgeport,University of Bridgeport,2018,complete,44,36,84912.0,8,upper_bound_all_authors
 bridgeport,University of Bridgeport,2019,complete,16,14,24458.0,2,upper_bound_all_authors
-bridgeport,University of Bridgeport,2020,complete,25,23,35052.0,2,upper_bound_all_authors
+bridgeport,University of Bridgeport,2020,complete,26,24,37052.0,2,upper_bound_all_authors
 bridgeport,University of Bridgeport,2021,complete,24,20,34260.0,4,upper_bound_all_authors
-bridgeport,University of Bridgeport,2022,complete,20,17,35595.0,3,upper_bound_all_authors
+bridgeport,University of Bridgeport,2022,complete,19,16,35434.0,3,upper_bound_all_authors
 bridgeport,University of Bridgeport,2023,complete,22,19,35360.0,3,upper_bound_all_authors
 bridgeport,University of Bridgeport,2024,complete,24,19,31542.0,5,upper_bound_all_authors
 bridgeport,University of Bridgeport,2025,complete,60,31,68148.0,29,upper_bound_all_authors
-bridgeport,University of Bridgeport,2026,incomplete,37,23,51865.0,14,upper_bound_all_authors
-ccsu,Central Connecticut State University,2015,complete,13,12,20399.0,1,upper_bound_all_authors
-ccsu,Central Connecticut State University,2016,complete,4,4,7580.0,0,upper_bound_all_authors
-ccsu,Central Connecticut State University,2017,complete,13,9,18932.0,4,upper_bound_all_authors
-ccsu,Central Connecticut State University,2018,complete,18,14,28398.0,4,upper_bound_all_authors
-ccsu,Central Connecticut State University,2019,complete,28,25,52652.0,3,upper_bound_all_authors
-ccsu,Central Connecticut State University,2020,complete,16,15,28228.0,1,upper_bound_all_authors
-ccsu,Central Connecticut State University,2021,complete,24,17,31839.0,7,upper_bound_all_authors
-ccsu,Central Connecticut State University,2022,complete,36,23,49894.0,13,upper_bound_all_authors
-ccsu,Central Connecticut State University,2023,complete,38,32,79480.0,6,upper_bound_all_authors
-ccsu,Central Connecticut State University,2024,complete,36,35,70003.0,1,upper_bound_all_authors
-ccsu,Central Connecticut State University,2025,complete,41,36,93293.0,5,upper_bound_all_authors
-ccsu,Central Connecticut State University,2026,incomplete,40,33,80157.0,7,upper_bound_all_authors
-conncoll,Connecticut College,2015,complete,5,5,13110.0,0,upper_bound_all_authors
-conncoll,Connecticut College,2016,complete,7,7,23123.0,0,upper_bound_all_authors
-conncoll,Connecticut College,2017,complete,5,3,7907.0,2,upper_bound_all_authors
-conncoll,Connecticut College,2018,complete,16,15,39316.0,1,upper_bound_all_authors
+bridgeport,University of Bridgeport,2026,incomplete,39,25,55635.0,14,upper_bound_all_authors
+ccsu,Central Connecticut State University,2015,complete,13,12,20559.0,1,upper_bound_all_authors
+ccsu,Central Connecticut State University,2016,complete,6,5,10590.0,1,upper_bound_all_authors
+ccsu,Central Connecticut State University,2017,complete,13,9,19032.0,4,upper_bound_all_authors
+ccsu,Central Connecticut State University,2018,complete,18,14,24606.0,4,upper_bound_all_authors
+ccsu,Central Connecticut State University,2019,complete,25,22,40721.0,3,upper_bound_all_authors
+ccsu,Central Connecticut State University,2020,complete,15,14,23228.0,1,upper_bound_all_authors
+ccsu,Central Connecticut State University,2021,complete,23,16,28346.0,7,upper_bound_all_authors
+ccsu,Central Connecticut State University,2022,complete,36,23,42733.0,13,upper_bound_all_authors
+ccsu,Central Connecticut State University,2023,complete,36,30,75314.0,6,upper_bound_all_authors
+ccsu,Central Connecticut State University,2024,complete,37,36,67828.0,1,upper_bound_all_authors
+ccsu,Central Connecticut State University,2025,complete,40,36,87728.0,4,upper_bound_all_authors
+ccsu,Central Connecticut State University,2026,incomplete,44,36,86363.0,8,upper_bound_all_authors
+conncoll,Connecticut College,2015,complete,6,5,13210.0,1,upper_bound_all_authors
+conncoll,Connecticut College,2016,complete,6,6,19170.0,0,upper_bound_all_authors
+conncoll,Connecticut College,2017,complete,11,3,7907.0,8,upper_bound_all_authors
+conncoll,Connecticut College,2018,complete,18,15,39576.0,3,upper_bound_all_authors
 conncoll,Connecticut College,2019,complete,11,7,14594.0,4,upper_bound_all_authors
 conncoll,Connecticut College,2020,complete,7,5,9981.0,2,upper_bound_all_authors
 conncoll,Connecticut College,2021,complete,10,10,18891.0,0,upper_bound_all_authors
 conncoll,Connecticut College,2022,complete,14,13,25385.0,1,upper_bound_all_authors
 conncoll,Connecticut College,2023,complete,20,17,49392.0,3,upper_bound_all_authors
 conncoll,Connecticut College,2024,complete,17,16,47770.0,1,upper_bound_all_authors
-conncoll,Connecticut College,2025,complete,29,27,83125.0,2,upper_bound_all_authors
+conncoll,Connecticut College,2025,complete,28,26,79148.0,2,upper_bound_all_authors
 conncoll,Connecticut College,2026,incomplete,13,11,34716.0,2,upper_bound_all_authors
-ecsu,Eastern Connecticut State University,2015,complete,5,3,4789.0,2,upper_bound_all_authors
-ecsu,Eastern Connecticut State University,2016,complete,5,3,9364.0,2,upper_bound_all_authors
-ecsu,Eastern Connecticut State University,2017,complete,5,5,13388.0,0,upper_bound_all_authors
-ecsu,Eastern Connecticut State University,2018,complete,29,5,14868.0,24,upper_bound_all_authors
+ecsu,Eastern Connecticut State University,2015,complete,5,4,7689.0,1,upper_bound_all_authors
+ecsu,Eastern Connecticut State University,2016,complete,5,3,9464.0,2,upper_bound_all_authors
+ecsu,Eastern Connecticut State University,2017,complete,4,4,9411.0,0,upper_bound_all_authors
+ecsu,Eastern Connecticut State University,2018,complete,30,6,18468.0,24,upper_bound_all_authors
 ecsu,Eastern Connecticut State University,2019,complete,8,8,16203.0,0,upper_bound_all_authors
-ecsu,Eastern Connecticut State University,2020,complete,10,9,18384.0,1,upper_bound_all_authors
-ecsu,Eastern Connecticut State University,2021,complete,23,18,34299.0,5,upper_bound_all_authors
+ecsu,Eastern Connecticut State University,2020,complete,9,8,15634.0,1,upper_bound_all_authors
+ecsu,Eastern Connecticut State University,2021,complete,25,20,37399.0,5,upper_bound_all_authors
 ecsu,Eastern Connecticut State University,2022,complete,8,7,12300.0,1,upper_bound_all_authors
-ecsu,Eastern Connecticut State University,2023,complete,14,13,32592.0,1,upper_bound_all_authors
+ecsu,Eastern Connecticut State University,2023,complete,15,14,30577.0,1,upper_bound_all_authors
 ecsu,Eastern Connecticut State University,2024,complete,14,11,24527.0,3,upper_bound_all_authors
-ecsu,Eastern Connecticut State University,2025,complete,13,11,23271.0,2,upper_bound_all_authors
-ecsu,Eastern Connecticut State University,2026,incomplete,19,14,34884.0,5,upper_bound_all_authors
-fairfield,Fairfield University,2015,complete,23,12,45268.0,11,upper_bound_all_authors
-fairfield,Fairfield University,2016,complete,20,10,29222.0,10,upper_bound_all_authors
-fairfield,Fairfield University,2017,complete,34,20,64541.0,14,upper_bound_all_authors
-fairfield,Fairfield University,2018,complete,24,7,20041.0,17,upper_bound_all_authors
+ecsu,Eastern Connecticut State University,2025,complete,12,10,19294.0,2,upper_bound_all_authors
+ecsu,Eastern Connecticut State University,2026,incomplete,19,14,35184.0,5,upper_bound_all_authors
+fairfield,Fairfield University,2015,complete,23,12,45368.0,11,upper_bound_all_authors
+fairfield,Fairfield University,2016,complete,21,11,29882.0,10,upper_bound_all_authors
+fairfield,Fairfield University,2017,complete,35,21,65441.0,14,upper_bound_all_authors
+fairfield,Fairfield University,2018,complete,24,7,20201.0,17,upper_bound_all_authors
 fairfield,Fairfield University,2019,complete,16,13,36934.0,3,upper_bound_all_authors
-fairfield,Fairfield University,2020,complete,20,17,40889.0,3,upper_bound_all_authors
-fairfield,Fairfield University,2021,complete,30,26,84092.0,4,upper_bound_all_authors
+fairfield,Fairfield University,2020,complete,18,15,30889.0,3,upper_bound_all_authors
+fairfield,Fairfield University,2021,complete,33,29,86642.0,4,upper_bound_all_authors
 fairfield,Fairfield University,2022,complete,30,29,68821.0,1,upper_bound_all_authors
-fairfield,Fairfield University,2023,complete,34,31,95162.0,3,upper_bound_all_authors
+fairfield,Fairfield University,2023,complete,35,32,99162.0,3,upper_bound_all_authors
 fairfield,Fairfield University,2024,complete,53,51,154909.0,2,upper_bound_all_authors
-fairfield,Fairfield University,2025,complete,62,48,146955.0,14,upper_bound_all_authors
-fairfield,Fairfield University,2026,incomplete,61,49,165724.0,12,upper_bound_all_authors
-hartford,University of Hartford,2015,complete,10,5,8991.0,5,upper_bound_all_authors
-hartford,University of Hartford,2016,complete,16,15,31664.0,1,upper_bound_all_authors
-hartford,University of Hartford,2017,complete,16,14,28764.0,2,upper_bound_all_authors
-hartford,University of Hartford,2018,complete,15,15,36502.0,0,upper_bound_all_authors
-hartford,University of Hartford,2019,complete,14,10,27916.0,4,upper_bound_all_authors
+fairfield,Fairfield University,2025,complete,65,51,150700.0,14,upper_bound_all_authors
+fairfield,Fairfield University,2026,incomplete,65,52,168574.0,13,upper_bound_all_authors
+hartford,University of Hartford,2015,complete,10,5,8008.0,5,upper_bound_all_authors
+hartford,University of Hartford,2016,complete,17,16,34774.0,1,upper_bound_all_authors
+hartford,University of Hartford,2017,complete,17,15,32064.0,2,upper_bound_all_authors
+hartford,University of Hartford,2018,complete,15,15,36882.0,0,upper_bound_all_authors
+hartford,University of Hartford,2019,complete,13,9,23939.0,4,upper_bound_all_authors
 hartford,University of Hartford,2020,complete,25,21,35809.0,4,upper_bound_all_authors
-hartford,University of Hartford,2021,complete,23,22,44529.0,1,upper_bound_all_authors
+hartford,University of Hartford,2021,complete,24,23,44779.0,1,upper_bound_all_authors
 hartford,University of Hartford,2022,complete,23,22,56090.0,1,upper_bound_all_authors
-hartford,University of Hartford,2023,complete,27,27,66207.0,0,upper_bound_all_authors
-hartford,University of Hartford,2024,complete,28,23,66994.0,5,upper_bound_all_authors
-hartford,University of Hartford,2025,complete,35,24,72255.0,11,upper_bound_all_authors
-hartford,University of Hartford,2026,incomplete,42,36,121247.0,6,upper_bound_all_authors
+hartford,University of Hartford,2023,complete,29,29,68957.0,0,upper_bound_all_authors
+hartford,University of Hartford,2024,complete,28,24,68244.0,4,upper_bound_all_authors
+hartford,University of Hartford,2025,complete,34,23,68278.0,11,upper_bound_all_authors
+hartford,University of Hartford,2026,incomplete,45,39,126799.0,6,upper_bound_all_authors
 newhaven,University of New Haven,2015,complete,14,4,8398.0,10,upper_bound_all_authors
 newhaven,University of New Haven,2016,complete,19,12,31836.0,7,upper_bound_all_authors
-newhaven,University of New Haven,2017,complete,12,9,31738.0,3,upper_bound_all_authors
+newhaven,University of New Haven,2017,complete,12,9,32098.0,3,upper_bound_all_authors
 newhaven,University of New Haven,2018,complete,9,8,19407.0,1,upper_bound_all_authors
-newhaven,University of New Haven,2019,complete,26,25,61586.0,1,upper_bound_all_authors
-newhaven,University of New Haven,2020,complete,26,24,44391.0,2,upper_bound_all_authors
+newhaven,University of New Haven,2019,complete,29,27,62775.0,2,upper_bound_all_authors
+newhaven,University of New Haven,2020,complete,26,24,44541.0,2,upper_bound_all_authors
 newhaven,University of New Haven,2021,complete,40,38,103535.0,2,upper_bound_all_authors
-newhaven,University of New Haven,2022,complete,53,42,104629.0,11,upper_bound_all_authors
-newhaven,University of New Haven,2023,complete,80,60,130580.0,20,upper_bound_all_authors
-newhaven,University of New Haven,2024,complete,120,73,200852.0,47,upper_bound_all_authors
-newhaven,University of New Haven,2025,complete,154,73,208144.0,81,upper_bound_all_authors
-newhaven,University of New Haven,2026,incomplete,128,87,255177.0,41,upper_bound_all_authors
+newhaven,University of New Haven,2022,complete,51,40,101839.0,11,upper_bound_all_authors
+newhaven,University of New Haven,2023,complete,84,64,137186.0,20,upper_bound_all_authors
+newhaven,University of New Haven,2024,complete,122,74,198418.0,48,upper_bound_all_authors
+newhaven,University of New Haven,2025,complete,158,77,210208.0,81,upper_bound_all_authors
+newhaven,University of New Haven,2026,incomplete,136,94,273962.0,42,upper_bound_all_authors
 quinnipiac,Quinnipiac University,2015,complete,19,8,14365.0,11,upper_bound_all_authors
-quinnipiac,Quinnipiac University,2016,complete,16,12,27249.0,4,upper_bound_all_authors
-quinnipiac,Quinnipiac University,2017,complete,26,19,38197.0,7,upper_bound_all_authors
+quinnipiac,Quinnipiac University,2016,complete,16,12,27709.0,4,upper_bound_all_authors
+quinnipiac,Quinnipiac University,2017,complete,27,20,40357.0,7,upper_bound_all_authors
 quinnipiac,Quinnipiac University,2018,complete,25,19,56305.0,6,upper_bound_all_authors
-quinnipiac,Quinnipiac University,2019,complete,31,28,60512.0,3,upper_bound_all_authors
-quinnipiac,Quinnipiac University,2020,complete,46,40,80551.0,6,upper_bound_all_authors
-quinnipiac,Quinnipiac University,2021,complete,74,67,135402.0,7,upper_bound_all_authors
-quinnipiac,Quinnipiac University,2022,complete,75,70,158532.0,5,upper_bound_all_authors
-quinnipiac,Quinnipiac University,2023,complete,65,57,130029.0,8,upper_bound_all_authors
-quinnipiac,Quinnipiac University,2024,complete,93,80,188673.0,13,upper_bound_all_authors
-quinnipiac,Quinnipiac University,2025,complete,139,125,345684.0,14,upper_bound_all_authors
-quinnipiac,Quinnipiac University,2026,incomplete,123,104,280497.0,19,upper_bound_all_authors
-sacredheart,Sacred Heart University,2015,complete,7,5,12127.0,2,upper_bound_all_authors
-sacredheart,Sacred Heart University,2016,complete,8,3,8180.0,5,upper_bound_all_authors
+quinnipiac,Quinnipiac University,2019,complete,31,28,58701.0,3,upper_bound_all_authors
+quinnipiac,Quinnipiac University,2020,complete,42,36,71401.0,6,upper_bound_all_authors
+quinnipiac,Quinnipiac University,2021,complete,75,68,134939.0,7,upper_bound_all_authors
+quinnipiac,Quinnipiac University,2022,complete,74,69,153055.0,5,upper_bound_all_authors
+quinnipiac,Quinnipiac University,2023,complete,65,57,127277.0,8,upper_bound_all_authors
+quinnipiac,Quinnipiac University,2024,complete,95,82,190313.0,13,upper_bound_all_authors
+quinnipiac,Quinnipiac University,2025,complete,145,131,352158.0,14,upper_bound_all_authors
+quinnipiac,Quinnipiac University,2026,incomplete,129,110,286247.0,19,upper_bound_all_authors
+sacredheart,Sacred Heart University,2015,complete,8,6,12735.0,2,upper_bound_all_authors
+sacredheart,Sacred Heart University,2016,complete,9,4,9258.0,5,upper_bound_all_authors
 sacredheart,Sacred Heart University,2017,complete,6,5,8328.0,1,upper_bound_all_authors
 sacredheart,Sacred Heart University,2018,complete,9,7,14075.0,2,upper_bound_all_authors
-sacredheart,Sacred Heart University,2019,complete,14,14,26092.0,0,upper_bound_all_authors
-sacredheart,Sacred Heart University,2020,complete,11,10,24568.0,1,upper_bound_all_authors
-sacredheart,Sacred Heart University,2021,complete,25,22,47557.0,3,upper_bound_all_authors
-sacredheart,Sacred Heart University,2022,complete,28,22,52274.0,6,upper_bound_all_authors
+sacredheart,Sacred Heart University,2019,complete,16,16,26891.0,0,upper_bound_all_authors
+sacredheart,Sacred Heart University,2020,complete,10,9,15818.0,1,upper_bound_all_authors
+sacredheart,Sacred Heart University,2021,complete,24,21,41070.0,3,upper_bound_all_authors
+sacredheart,Sacred Heart University,2022,complete,25,19,42294.0,6,upper_bound_all_authors
 sacredheart,Sacred Heart University,2023,complete,24,22,54325.0,2,upper_bound_all_authors
-sacredheart,Sacred Heart University,2024,complete,48,34,111954.0,14,upper_bound_all_authors
-sacredheart,Sacred Heart University,2025,complete,70,45,121137.0,25,upper_bound_all_authors
-sacredheart,Sacred Heart University,2026,incomplete,39,30,88321.0,9,upper_bound_all_authors
-scsu,Southern Connecticut State University,2015,complete,12,6,20195.0,6,upper_bound_all_authors
-scsu,Southern Connecticut State University,2016,complete,6,5,15656.0,1,upper_bound_all_authors
-scsu,Southern Connecticut State University,2017,complete,11,11,25080.0,0,upper_bound_all_authors
+sacredheart,Sacred Heart University,2024,complete,45,32,102129.0,13,upper_bound_all_authors
+sacredheart,Sacred Heart University,2025,complete,66,41,102502.0,25,upper_bound_all_authors
+sacredheart,Sacred Heart University,2026,incomplete,45,35,100277.0,10,upper_bound_all_authors
+scsu,Southern Connecticut State University,2015,complete,14,6,20195.0,8,upper_bound_all_authors
+scsu,Southern Connecticut State University,2016,complete,6,5,16176.0,1,upper_bound_all_authors
+scsu,Southern Connecticut State University,2017,complete,11,11,25400.0,0,upper_bound_all_authors
 scsu,Southern Connecticut State University,2018,complete,22,14,41277.0,8,upper_bound_all_authors
 scsu,Southern Connecticut State University,2019,complete,24,19,36324.0,5,upper_bound_all_authors
 scsu,Southern Connecticut State University,2020,complete,22,17,35176.0,5,upper_bound_all_authors
 scsu,Southern Connecticut State University,2021,complete,38,31,70783.0,7,upper_bound_all_authors
-scsu,Southern Connecticut State University,2022,complete,39,33,96756.0,6,upper_bound_all_authors
+scsu,Southern Connecticut State University,2022,complete,40,34,98706.0,6,upper_bound_all_authors
 scsu,Southern Connecticut State University,2023,complete,36,34,75697.0,2,upper_bound_all_authors
-scsu,Southern Connecticut State University,2024,complete,39,30,105385.0,9,upper_bound_all_authors
-scsu,Southern Connecticut State University,2025,complete,53,39,125495.0,14,upper_bound_all_authors
-scsu,Southern Connecticut State University,2026,incomplete,47,35,107171.0,12,upper_bound_all_authors
-statewide,Connecticut (all 17 institutions),2015,complete,2074,1724,5431070.0,350,upper_bound_all_authors
-statewide,Connecticut (all 17 institutions),2016,complete,2329,1980,6349830.0,349,upper_bound_all_authors
-statewide,Connecticut (all 17 institutions),2017,complete,2587,2270,7222909.0,317,upper_bound_all_authors
-statewide,Connecticut (all 17 institutions),2018,complete,3010,2557,8488539.0,453,upper_bound_all_authors
-statewide,Connecticut (all 17 institutions),2019,complete,3434,3050,8076634.0,384,upper_bound_all_authors
-statewide,Connecticut (all 17 institutions),2020,complete,4552,4056,11206796.0,496,upper_bound_all_authors
-statewide,Connecticut (all 17 institutions),2021,complete,5414,4839,13522501.0,575,upper_bound_all_authors
-statewide,Connecticut (all 17 institutions),2022,complete,6212,5571,16829258.0,641,upper_bound_all_authors
-statewide,Connecticut (all 17 institutions),2023,complete,6612,5803,18885235.0,809,upper_bound_all_authors
-statewide,Connecticut (all 17 institutions),2024,complete,7293,6425,22415911.0,868,upper_bound_all_authors
-statewide,Connecticut (all 17 institutions),2025,complete,8408,7364,26850896.0,1044,upper_bound_all_authors
-statewide,Connecticut (all 17 institutions),2026,incomplete,8173,7156,26271323.0,1017,upper_bound_all_authors
-statewide_no_yale,Connecticut without Yale,2015,complete,723,610,1693891.0,113,upper_bound_all_authors
-statewide_no_yale,Connecticut without Yale,2016,complete,766,645,1842759.0,121,upper_bound_all_authors
-statewide_no_yale,Connecticut without Yale,2017,complete,869,745,2152670.0,124,upper_bound_all_authors
-statewide_no_yale,Connecticut without Yale,2018,complete,1011,827,2428275.0,184,upper_bound_all_authors
-statewide_no_yale,Connecticut without Yale,2019,complete,1159,1042,2543295.0,117,upper_bound_all_authors
-statewide_no_yale,Connecticut without Yale,2020,complete,1429,1297,3191842.0,132,upper_bound_all_authors
-statewide_no_yale,Connecticut without Yale,2021,complete,1718,1539,3814177.0,179,upper_bound_all_authors
-statewide_no_yale,Connecticut without Yale,2022,complete,1863,1681,4522995.0,182,upper_bound_all_authors
-statewide_no_yale,Connecticut without Yale,2023,complete,2000,1739,5028773.0,261,upper_bound_all_authors
-statewide_no_yale,Connecticut without Yale,2024,complete,2232,1942,6159317.0,290,upper_bound_all_authors
-statewide_no_yale,Connecticut without Yale,2025,complete,2629,2233,7418350.0,396,upper_bound_all_authors
-statewide_no_yale,Connecticut without Yale,2026,incomplete,2449,2085,6872241.0,364,upper_bound_all_authors
-trinity,Trinity College,2015,complete,16,13,41988.0,3,upper_bound_all_authors
-trinity,Trinity College,2016,complete,13,10,34680.0,3,upper_bound_all_authors
-trinity,Trinity College,2017,complete,15,13,29250.0,2,upper_bound_all_authors
+scsu,Southern Connecticut State University,2024,complete,38,29,101010.0,9,upper_bound_all_authors
+scsu,Southern Connecticut State University,2025,complete,55,40,127485.0,15,upper_bound_all_authors
+scsu,Southern Connecticut State University,2026,incomplete,53,38,117687.0,15,upper_bound_all_authors
+statewide,Connecticut (all 17 institutions),2015,complete,2110,1756,5539667.0,354,upper_bound_all_authors
+statewide,Connecticut (all 17 institutions),2016,complete,2364,2011,6473355.0,353,upper_bound_all_authors
+statewide,Connecticut (all 17 institutions),2017,complete,2609,2286,7326494.0,323,upper_bound_all_authors
+statewide,Connecticut (all 17 institutions),2018,complete,2968,2519,8333268.0,449,upper_bound_all_authors
+statewide,Connecticut (all 17 institutions),2019,complete,3359,2984,7857361.0,375,upper_bound_all_authors
+statewide,Connecticut (all 17 institutions),2020,complete,4484,3996,10913904.0,488,upper_bound_all_authors
+statewide,Connecticut (all 17 institutions),2021,complete,5422,4852,13475449.0,570,upper_bound_all_authors
+statewide,Connecticut (all 17 institutions),2022,complete,6199,5571,16703058.0,628,upper_bound_all_authors
+statewide,Connecticut (all 17 institutions),2023,complete,6649,5841,18874755.0,808,upper_bound_all_authors
+statewide,Connecticut (all 17 institutions),2024,complete,7310,6444,22151774.0,866,upper_bound_all_authors
+statewide,Connecticut (all 17 institutions),2025,complete,8400,7355,26434604.0,1045,upper_bound_all_authors
+statewide,Connecticut (all 17 institutions),2026,incomplete,8693,7656,27820115.0,1037,upper_bound_all_authors
+statewide_no_yale,Connecticut without Yale,2015,complete,738,622,1730531.0,116,upper_bound_all_authors
+statewide_no_yale,Connecticut without Yale,2016,complete,783,660,1887715.0,123,upper_bound_all_authors
+statewide_no_yale,Connecticut without Yale,2017,complete,871,742,2154463.0,129,upper_bound_all_authors
+statewide_no_yale,Connecticut without Yale,2018,complete,1012,829,2421030.0,183,upper_bound_all_authors
+statewide_no_yale,Connecticut without Yale,2019,complete,1128,1016,2450243.0,112,upper_bound_all_authors
+statewide_no_yale,Connecticut without Yale,2020,complete,1383,1253,3023891.0,130,upper_bound_all_authors
+statewide_no_yale,Connecticut without Yale,2021,complete,1722,1543,3783850.0,179,upper_bound_all_authors
+statewide_no_yale,Connecticut without Yale,2022,complete,1852,1670,4454735.0,182,upper_bound_all_authors
+statewide_no_yale,Connecticut without Yale,2023,complete,2033,1774,5086499.0,259,upper_bound_all_authors
+statewide_no_yale,Connecticut without Yale,2024,complete,2239,1952,6080878.0,287,upper_bound_all_authors
+statewide_no_yale,Connecticut without Yale,2025,complete,2642,2245,7312699.0,397,upper_bound_all_authors
+statewide_no_yale,Connecticut without Yale,2026,incomplete,2639,2258,7335213.0,381,upper_bound_all_authors
+trinity,Trinity College,2015,complete,16,13,42708.0,3,upper_bound_all_authors
+trinity,Trinity College,2016,complete,13,10,35400.0,3,upper_bound_all_authors
+trinity,Trinity College,2017,complete,15,13,29350.0,2,upper_bound_all_authors
 trinity,Trinity College,2018,complete,14,13,30322.0,1,upper_bound_all_authors
 trinity,Trinity College,2019,complete,16,14,24071.0,2,upper_bound_all_authors
 trinity,Trinity College,2020,complete,15,14,35778.0,1,upper_bound_all_authors
 trinity,Trinity College,2021,complete,24,21,47791.0,3,upper_bound_all_authors
-trinity,Trinity College,2022,complete,20,19,49396.0,1,upper_bound_all_authors
-trinity,Trinity College,2023,complete,33,27,60944.0,6,upper_bound_all_authors
-trinity,Trinity College,2024,complete,33,26,74744.0,7,upper_bound_all_authors
-trinity,Trinity College,2025,complete,38,32,84536.0,6,upper_bound_all_authors
-trinity,Trinity College,2026,incomplete,21,16,43947.0,5,upper_bound_all_authors
-uconn,University of Connecticut (incl. UConn Health),2015,complete,569,509,1427988.0,60,upper_bound_all_authors
-uconn,University of Connecticut (incl. UConn Health),2016,complete,601,525,1526607.0,76,upper_bound_all_authors
-uconn,University of Connecticut (incl. UConn Health),2017,complete,675,596,1770912.0,79,upper_bound_all_authors
-uconn,University of Connecticut (incl. UConn Health),2018,complete,762,655,1983744.0,107,upper_bound_all_authors
-uconn,University of Connecticut (incl. UConn Health),2019,complete,917,836,2091411.0,81,upper_bound_all_authors
-uconn,University of Connecticut (incl. UConn Health),2020,complete,1166,1066,2706385.0,100,upper_bound_all_authors
-uconn,University of Connecticut (incl. UConn Health),2021,complete,1318,1202,3048925.0,116,upper_bound_all_authors
-uconn,University of Connecticut (incl. UConn Health),2022,complete,1427,1299,3554941.0,128,upper_bound_all_authors
-uconn,University of Connecticut (incl. UConn Health),2023,complete,1525,1336,3953084.0,189,upper_bound_all_authors
-uconn,University of Connecticut (incl. UConn Health),2024,complete,1641,1468,4826158.0,173,upper_bound_all_authors
-uconn,University of Connecticut (incl. UConn Health),2025,complete,1833,1642,5694129.0,191,upper_bound_all_authors
-uconn,University of Connecticut (incl. UConn Health),2026,incomplete,1745,1528,5189147.0,217,upper_bound_all_authors
-uscga,United States Coast Guard Academy,2015,complete,1,0,0.0,1,upper_bound_all_authors
+trinity,Trinity College,2022,complete,19,18,48296.0,1,upper_bound_all_authors
+trinity,Trinity College,2023,complete,35,29,64222.0,6,upper_bound_all_authors
+trinity,Trinity College,2024,complete,34,27,75094.0,7,upper_bound_all_authors
+trinity,Trinity College,2025,complete,41,35,90488.0,6,upper_bound_all_authors
+trinity,Trinity College,2026,incomplete,24,18,50217.0,6,upper_bound_all_authors
+uconn,University of Connecticut (incl. UConn Health),2015,complete,577,516,1456295.0,61,upper_bound_all_authors
+uconn,University of Connecticut (incl. UConn Health),2016,complete,614,538,1564807.0,76,upper_bound_all_authors
+uconn,University of Connecticut (incl. UConn Health),2017,complete,669,591,1768795.0,78,upper_bound_all_authors
+uconn,University of Connecticut (incl. UConn Health),2018,complete,760,656,1975491.0,104,upper_bound_all_authors
+uconn,University of Connecticut (incl. UConn Health),2019,complete,884,809,2012890.0,75,upper_bound_all_authors
+uconn,University of Connecticut (incl. UConn Health),2020,complete,1126,1028,2562722.0,98,upper_bound_all_authors
+uconn,University of Connecticut (incl. UConn Health),2021,complete,1317,1201,3026353.0,116,upper_bound_all_authors
+uconn,University of Connecticut (incl. UConn Health),2022,complete,1423,1295,3513550.0,128,upper_bound_all_authors
+uconn,University of Connecticut (incl. UConn Health),2023,complete,1548,1361,3998872.0,187,upper_bound_all_authors
+uconn,University of Connecticut (incl. UConn Health),2024,complete,1647,1476,4768788.0,171,upper_bound_all_authors
+uconn,University of Connecticut (incl. UConn Health),2025,complete,1832,1640,5596042.0,192,upper_bound_all_authors
+uconn,University of Connecticut (incl. UConn Health),2026,incomplete,1874,1651,5539097.0,223,upper_bound_all_authors
+uscga,United States Coast Guard Academy,2015,complete,2,1,738.0,1,upper_bound_all_authors
 uscga,United States Coast Guard Academy,2016,complete,1,1,738.0,0,upper_bound_all_authors
 uscga,United States Coast Guard Academy,2017,complete,2,0,0.0,2,upper_bound_all_authors
 uscga,United States Coast Guard Academy,2018,complete,2,2,5088.0,0,upper_bound_all_authors
@@ -179,162 +179,162 @@ uscga,United States Coast Guard Academy,2023,complete,3,2,8295.0,1,upper_bound_a
 uscga,United States Coast Guard Academy,2024,complete,12,11,29957.0,1,upper_bound_all_authors
 uscga,United States Coast Guard Academy,2025,complete,3,2,7180.0,1,upper_bound_all_authors
 uscga,United States Coast Guard Academy,2026,incomplete,7,7,24540.0,0,upper_bound_all_authors
-usj,University of Saint Joseph,2015,complete,4,4,7059.0,0,upper_bound_all_authors
-usj,University of Saint Joseph,2016,complete,11,10,25172.0,1,upper_bound_all_authors
-usj,University of Saint Joseph,2017,complete,7,5,15341.0,2,upper_bound_all_authors
+usj,University of Saint Joseph,2015,complete,5,5,9909.0,0,upper_bound_all_authors
+usj,University of Saint Joseph,2016,complete,10,9,25432.0,1,upper_bound_all_authors
+usj,University of Saint Joseph,2017,complete,8,6,18901.0,2,upper_bound_all_authors
 usj,University of Saint Joseph,2018,complete,6,3,6754.0,3,upper_bound_all_authors
-usj,University of Saint Joseph,2019,complete,9,6,11321.0,3,upper_bound_all_authors
-usj,University of Saint Joseph,2020,complete,14,13,26910.0,1,upper_bound_all_authors
+usj,University of Saint Joseph,2019,complete,7,4,6971.0,3,upper_bound_all_authors
+usj,University of Saint Joseph,2020,complete,12,11,19602.0,1,upper_bound_all_authors
 usj,University of Saint Joseph,2021,complete,11,9,17323.0,2,upper_bound_all_authors
 usj,University of Saint Joseph,2022,complete,4,4,7956.0,0,upper_bound_all_authors
-usj,University of Saint Joseph,2023,complete,8,8,22134.0,0,upper_bound_all_authors
-usj,University of Saint Joseph,2024,complete,16,14,37806.0,2,upper_bound_all_authors
-usj,University of Saint Joseph,2025,complete,15,11,32401.0,4,upper_bound_all_authors
-usj,University of Saint Joseph,2026,incomplete,11,11,35158.0,0,upper_bound_all_authors
-wcsu,Western Connecticut State University,2015,complete,2,2,3855.0,0,upper_bound_all_authors
-wcsu,Western Connecticut State University,2016,complete,4,4,6044.0,0,upper_bound_all_authors
-wcsu,Western Connecticut State University,2017,complete,1,0,0.0,1,upper_bound_all_authors
+usj,University of Saint Joseph,2023,complete,9,9,26134.0,0,upper_bound_all_authors
+usj,University of Saint Joseph,2024,complete,16,14,33806.0,2,upper_bound_all_authors
+usj,University of Saint Joseph,2025,complete,14,10,30471.0,4,upper_bound_all_authors
+usj,University of Saint Joseph,2026,incomplete,13,13,39108.0,0,upper_bound_all_authors
+wcsu,Western Connecticut State University,2015,complete,2,2,4015.0,0,upper_bound_all_authors
+wcsu,Western Connecticut State University,2016,complete,3,3,5397.0,0,upper_bound_all_authors
+wcsu,Western Connecticut State University,2017,complete,2,1,647.0,1,upper_bound_all_authors
 wcsu,Western Connecticut State University,2018,complete,4,4,7638.0,0,upper_bound_all_authors
 wcsu,Western Connecticut State University,2019,complete,4,4,6470.0,0,upper_bound_all_authors
 wcsu,Western Connecticut State University,2020,complete,4,3,3902.0,1,upper_bound_all_authors
-wcsu,Western Connecticut State University,2021,complete,12,10,16653.0,2,upper_bound_all_authors
+wcsu,Western Connecticut State University,2021,complete,13,11,17201.0,2,upper_bound_all_authors
 wcsu,Western Connecticut State University,2022,complete,8,7,18388.0,1,upper_bound_all_authors
 wcsu,Western Connecticut State University,2023,complete,7,7,13418.0,0,upper_bound_all_authors
 wcsu,Western Connecticut State University,2024,complete,11,9,21366.0,2,upper_bound_all_authors
 wcsu,Western Connecticut State University,2025,complete,6,5,17767.0,1,upper_bound_all_authors
-wcsu,Western Connecticut State University,2026,incomplete,17,13,52527.0,4,upper_bound_all_authors
+wcsu,Western Connecticut State University,2026,incomplete,19,15,60308.0,4,upper_bound_all_authors
 wesleyan,Wesleyan University,2015,complete,24,19,53582.0,5,upper_bound_all_authors
-wesleyan,Wesleyan University,2016,complete,33,24,75751.0,9,upper_bound_all_authors
-wesleyan,Wesleyan University,2017,complete,35,29,82413.0,6,upper_bound_all_authors
-wesleyan,Wesleyan University,2018,complete,34,28,80287.0,6,upper_bound_all_authors
-wesleyan,Wesleyan University,2019,complete,46,38,98672.0,8,upper_bound_all_authors
-wesleyan,Wesleyan University,2020,complete,50,46,127530.0,4,upper_bound_all_authors
-wesleyan,Wesleyan University,2021,complete,81,63,172368.0,18,upper_bound_all_authors
-wesleyan,Wesleyan University,2022,complete,100,94,277976.0,6,upper_bound_all_authors
-wesleyan,Wesleyan University,2023,complete,105,86,316395.0,19,upper_bound_all_authors
+wesleyan,Wesleyan University,2016,complete,33,24,76591.0,9,upper_bound_all_authors
+wesleyan,Wesleyan University,2017,complete,33,27,78753.0,6,upper_bound_all_authors
+wesleyan,Wesleyan University,2018,complete,34,28,80907.0,6,upper_bound_all_authors
+wesleyan,Wesleyan University,2019,complete,45,37,94695.0,8,upper_bound_all_authors
+wesleyan,Wesleyan University,2020,complete,52,48,134050.0,4,upper_bound_all_authors
+wesleyan,Wesleyan University,2021,complete,80,62,168608.0,18,upper_bound_all_authors
+wesleyan,Wesleyan University,2022,complete,100,94,275826.0,6,upper_bound_all_authors
+wesleyan,Wesleyan University,2023,complete,108,89,323332.0,19,upper_bound_all_authors
 wesleyan,Wesleyan University,2024,complete,104,90,309148.0,14,upper_bound_all_authors
-wesleyan,Wesleyan University,2025,complete,137,123,414043.0,14,upper_bound_all_authors
-wesleyan,Wesleyan University,2026,incomplete,150,129,435485.0,21,upper_bound_all_authors
-yale,Yale University,2015,complete,1384,1142,3824218.0,242,upper_bound_all_authors
-yale,Yale University,2016,complete,1601,1364,4604680.0,237,upper_bound_all_authors
-yale,Yale University,2017,complete,1771,1570,5213895.0,201,upper_bound_all_authors
-yale,Yale University,2018,complete,2055,1776,6209795.0,279,upper_bound_all_authors
-yale,Yale University,2019,complete,2355,2078,5750453.0,277,upper_bound_all_authors
-yale,Yale University,2020,complete,3194,2823,8220707.0,371,upper_bound_all_authors
-yale,Yale University,2021,complete,3789,3387,9981061.0,402,upper_bound_all_authors
-yale,Yale University,2022,complete,4486,4015,12704911.0,471,upper_bound_all_authors
-yale,Yale University,2023,complete,4748,4185,14270735.0,563,upper_bound_all_authors
-yale,Yale University,2024,complete,5217,4629,16765484.0,588,upper_bound_all_authors
-yale,Yale University,2025,complete,5970,5305,20084049.0,665,upper_bound_all_authors
-yale,Yale University,2026,incomplete,5892,5219,19989160.0,673,upper_bound_all_authors
-bridgeport,University of Bridgeport,2015,complete,12,9,27130.0,3,corresponding_author
-bridgeport,University of Bridgeport,2016,complete,13,10,20578.0,3,corresponding_author
-bridgeport,University of Bridgeport,2017,complete,24,21,53504.0,3,corresponding_author
-bridgeport,University of Bridgeport,2018,complete,35,27,68763.0,8,corresponding_author
+wesleyan,Wesleyan University,2025,complete,141,127,418572.0,14,upper_bound_all_authors
+wesleyan,Wesleyan University,2026,incomplete,167,142,467826.0,25,upper_bound_all_authors
+yale,Yale University,2015,complete,1407,1164,3902243.0,243,upper_bound_all_authors
+yale,Yale University,2016,complete,1621,1382,4691069.0,239,upper_bound_all_authors
+yale,Yale University,2017,complete,1790,1588,5310710.0,202,upper_bound_all_authors
+yale,Yale University,2018,complete,2015,1739,6066517.0,276,upper_bound_all_authors
+yale,Yale University,2019,complete,2307,2034,5608248.0,273,upper_bound_all_authors
+yale,Yale University,2020,complete,3170,2805,8086713.0,365,upper_bound_all_authors
+yale,Yale University,2021,complete,3793,3396,9964336.0,397,upper_bound_all_authors
+yale,Yale University,2022,complete,4482,4024,12640895.0,458,upper_bound_all_authors
+yale,Yale University,2023,complete,4753,4189,14202127.0,564,upper_bound_all_authors
+yale,Yale University,2024,complete,5225,4636,16572368.0,589,upper_bound_all_authors
+yale,Yale University,2025,complete,5952,5287,19781966.0,665,upper_bound_all_authors
+yale,Yale University,2026,incomplete,6234,5560,21128328.0,674,upper_bound_all_authors
+bridgeport,University of Bridgeport,2015,complete,12,9,27290.0,3,corresponding_author
+bridgeport,University of Bridgeport,2016,complete,15,11,21596.0,4,corresponding_author
+bridgeport,University of Bridgeport,2017,complete,23,20,53564.0,3,corresponding_author
+bridgeport,University of Bridgeport,2018,complete,35,27,69063.0,8,corresponding_author
 bridgeport,University of Bridgeport,2019,complete,14,12,23301.0,2,corresponding_author
-bridgeport,University of Bridgeport,2020,complete,14,13,16430.0,1,corresponding_author
+bridgeport,University of Bridgeport,2020,complete,14,13,18150.0,1,corresponding_author
 bridgeport,University of Bridgeport,2021,complete,12,10,17468.0,2,corresponding_author
-bridgeport,University of Bridgeport,2022,complete,10,10,16445.0,0,corresponding_author
+bridgeport,University of Bridgeport,2022,complete,9,9,16284.0,0,corresponding_author
 bridgeport,University of Bridgeport,2023,complete,9,9,16003.0,0,corresponding_author
 bridgeport,University of Bridgeport,2024,complete,15,14,22588.0,1,corresponding_author
 bridgeport,University of Bridgeport,2025,complete,41,19,39628.0,22,corresponding_author
-bridgeport,University of Bridgeport,2026,incomplete,18,11,27344.0,7,corresponding_author
+bridgeport,University of Bridgeport,2026,incomplete,19,12,29324.0,7,corresponding_author
 ccsu,Central Connecticut State University,2015,complete,6,6,7904.0,0,corresponding_author
-ccsu,Central Connecticut State University,2016,complete,1,1,400.0,0,corresponding_author
+ccsu,Central Connecticut State University,2016,complete,3,2,3250.0,1,corresponding_author
 ccsu,Central Connecticut State University,2017,complete,4,2,4036.0,2,corresponding_author
-ccsu,Central Connecticut State University,2018,complete,7,5,7236.0,2,corresponding_author
+ccsu,Central Connecticut State University,2018,complete,7,5,3284.0,2,corresponding_author
 ccsu,Central Connecticut State University,2019,complete,12,10,8252.0,2,corresponding_author
 ccsu,Central Connecticut State University,2020,complete,10,9,9456.0,1,corresponding_author
-ccsu,Central Connecticut State University,2021,complete,12,10,17269.0,2,corresponding_author
-ccsu,Central Connecticut State University,2022,complete,19,11,24641.0,8,corresponding_author
-ccsu,Central Connecticut State University,2023,complete,23,17,34650.0,6,corresponding_author
-ccsu,Central Connecticut State University,2024,complete,16,16,27672.0,0,corresponding_author
-ccsu,Central Connecticut State University,2025,complete,16,15,33225.0,1,corresponding_author
-ccsu,Central Connecticut State University,2026,incomplete,13,13,19818.0,0,corresponding_author
-conncoll,Connecticut College,2015,complete,3,3,7538.0,0,corresponding_author
+ccsu,Central Connecticut State University,2021,complete,11,9,13776.0,2,corresponding_author
+ccsu,Central Connecticut State University,2022,complete,17,9,17411.0,8,corresponding_author
+ccsu,Central Connecticut State University,2023,complete,22,16,31035.0,6,corresponding_author
+ccsu,Central Connecticut State University,2024,complete,15,15,23297.0,0,corresponding_author
+ccsu,Central Connecticut State University,2025,complete,15,14,29248.0,1,corresponding_author
+ccsu,Central Connecticut State University,2026,incomplete,16,16,25427.0,0,corresponding_author
+conncoll,Connecticut College,2015,complete,4,3,7538.0,1,corresponding_author
 conncoll,Connecticut College,2016,complete,4,4,14290.0,0,corresponding_author
-conncoll,Connecticut College,2017,complete,2,1,2172.0,1,corresponding_author
-conncoll,Connecticut College,2018,complete,7,7,18762.0,0,corresponding_author
+conncoll,Connecticut College,2017,complete,8,1,2172.0,7,corresponding_author
+conncoll,Connecticut College,2018,complete,9,7,18922.0,2,corresponding_author
 conncoll,Connecticut College,2019,complete,6,4,5954.0,2,corresponding_author
 conncoll,Connecticut College,2020,complete,4,3,5111.0,1,corresponding_author
 conncoll,Connecticut College,2021,complete,5,5,10326.0,0,corresponding_author
 conncoll,Connecticut College,2022,complete,7,6,8357.0,1,corresponding_author
 conncoll,Connecticut College,2023,complete,6,5,10170.0,1,corresponding_author
 conncoll,Connecticut College,2024,complete,6,6,16660.0,0,corresponding_author
-conncoll,Connecticut College,2025,complete,15,14,42679.0,1,corresponding_author
+conncoll,Connecticut College,2025,complete,14,13,38702.0,1,corresponding_author
 conncoll,Connecticut College,2026,incomplete,4,4,14270.0,0,corresponding_author
-ecsu,Eastern Connecticut State University,2015,complete,2,2,3990.0,0,corresponding_author
+ecsu,Eastern Connecticut State University,2015,complete,2,2,4090.0,0,corresponding_author
 ecsu,Eastern Connecticut State University,2016,complete,1,0,0.0,1,corresponding_author
 ecsu,Eastern Connecticut State University,2017,complete,3,3,6274.0,0,corresponding_author
 ecsu,Eastern Connecticut State University,2018,complete,23,0,0.0,23,corresponding_author
 ecsu,Eastern Connecticut State University,2019,complete,4,4,7234.0,0,corresponding_author
-ecsu,Eastern Connecticut State University,2020,complete,5,4,6144.0,1,corresponding_author
-ecsu,Eastern Connecticut State University,2021,complete,10,5,9120.0,5,corresponding_author
+ecsu,Eastern Connecticut State University,2020,complete,4,3,3394.0,1,corresponding_author
+ecsu,Eastern Connecticut State University,2021,complete,12,7,12220.0,5,corresponding_author
 ecsu,Eastern Connecticut State University,2022,complete,3,3,6480.0,0,corresponding_author
-ecsu,Eastern Connecticut State University,2023,complete,5,5,10388.0,0,corresponding_author
+ecsu,Eastern Connecticut State University,2023,complete,7,7,11988.0,0,corresponding_author
 ecsu,Eastern Connecticut State University,2024,complete,6,3,4533.0,3,corresponding_author
-ecsu,Eastern Connecticut State University,2025,complete,6,5,13364.0,1,corresponding_author
+ecsu,Eastern Connecticut State University,2025,complete,5,4,9387.0,1,corresponding_author
 ecsu,Eastern Connecticut State University,2026,incomplete,7,6,12910.0,1,corresponding_author
 fairfield,Fairfield University,2015,complete,4,3,7388.0,1,corresponding_author
-fairfield,Fairfield University,2016,complete,11,5,16783.0,6,corresponding_author
-fairfield,Fairfield University,2017,complete,7,6,17705.0,1,corresponding_author
-fairfield,Fairfield University,2018,complete,15,2,6789.0,13,corresponding_author
+fairfield,Fairfield University,2016,complete,11,5,16943.0,6,corresponding_author
+fairfield,Fairfield University,2017,complete,7,6,17905.0,1,corresponding_author
+fairfield,Fairfield University,2018,complete,15,2,6949.0,13,corresponding_author
 fairfield,Fairfield University,2019,complete,9,8,24444.0,1,corresponding_author
-fairfield,Fairfield University,2020,complete,14,11,26508.0,3,corresponding_author
-fairfield,Fairfield University,2021,complete,9,8,16922.0,1,corresponding_author
+fairfield,Fairfield University,2020,complete,12,9,16508.0,3,corresponding_author
+fairfield,Fairfield University,2021,complete,10,9,17272.0,1,corresponding_author
 fairfield,Fairfield University,2022,complete,7,6,11174.0,1,corresponding_author
 fairfield,Fairfield University,2023,complete,9,8,21070.0,1,corresponding_author
 fairfield,Fairfield University,2024,complete,17,16,41301.0,1,corresponding_author
-fairfield,Fairfield University,2025,complete,25,19,53863.0,6,corresponding_author
-fairfield,Fairfield University,2026,incomplete,24,22,69752.0,2,corresponding_author
-hartford,University of Hartford,2015,complete,3,2,1700.0,1,corresponding_author
+fairfield,Fairfield University,2025,complete,26,20,54213.0,6,corresponding_author
+fairfield,Fairfield University,2026,incomplete,26,24,72292.0,2,corresponding_author
+hartford,University of Hartford,2015,complete,2,1,500.0,1,corresponding_author
 hartford,University of Hartford,2016,complete,9,8,10748.0,1,corresponding_author
 hartford,University of Hartford,2017,complete,8,7,14449.0,1,corresponding_author
-hartford,University of Hartford,2018,complete,7,7,16771.0,0,corresponding_author
+hartford,University of Hartford,2018,complete,7,7,16991.0,0,corresponding_author
 hartford,University of Hartford,2019,complete,3,2,7007.0,1,corresponding_author
 hartford,University of Hartford,2020,complete,10,9,14777.0,1,corresponding_author
 hartford,University of Hartford,2021,complete,11,11,25890.0,0,corresponding_author
 hartford,University of Hartford,2022,complete,10,9,16830.0,1,corresponding_author
 hartford,University of Hartford,2023,complete,9,9,25113.0,0,corresponding_author
-hartford,University of Hartford,2024,complete,12,7,16725.0,5,corresponding_author
-hartford,University of Hartford,2025,complete,14,9,29786.0,5,corresponding_author
-hartford,University of Hartford,2026,incomplete,17,16,53465.0,1,corresponding_author
-newhaven,University of New Haven,2015,complete,8,2,6008.0,6,corresponding_author
+hartford,University of Hartford,2024,complete,12,8,17975.0,4,corresponding_author
+hartford,University of Hartford,2025,complete,13,8,25809.0,5,corresponding_author
+hartford,University of Hartford,2026,incomplete,17,16,53565.0,1,corresponding_author
+newhaven,University of New Haven,2015,complete,7,2,6008.0,5,corresponding_author
 newhaven,University of New Haven,2016,complete,7,6,14239.0,1,corresponding_author
 newhaven,University of New Haven,2017,complete,6,5,14886.0,1,corresponding_author
 newhaven,University of New Haven,2018,complete,1,1,2750.0,0,corresponding_author
-newhaven,University of New Haven,2019,complete,10,9,17858.0,1,corresponding_author
-newhaven,University of New Haven,2020,complete,12,10,19748.0,2,corresponding_author
+newhaven,University of New Haven,2019,complete,13,11,19047.0,2,corresponding_author
+newhaven,University of New Haven,2020,complete,13,11,21138.0,2,corresponding_author
 newhaven,University of New Haven,2021,complete,17,15,38251.0,2,corresponding_author
-newhaven,University of New Haven,2022,complete,28,22,50979.0,6,corresponding_author
-newhaven,University of New Haven,2023,complete,41,30,63022.0,11,corresponding_author
-newhaven,University of New Haven,2024,complete,46,28,71864.0,18,corresponding_author
-newhaven,University of New Haven,2025,complete,71,30,86206.0,41,corresponding_author
-newhaven,University of New Haven,2026,incomplete,64,37,99728.0,27,corresponding_author
+newhaven,University of New Haven,2022,complete,26,20,48189.0,6,corresponding_author
+newhaven,University of New Haven,2023,complete,44,33,65858.0,11,corresponding_author
+newhaven,University of New Haven,2024,complete,45,27,71864.0,18,corresponding_author
+newhaven,University of New Haven,2025,complete,74,32,91297.0,42,corresponding_author
+newhaven,University of New Haven,2026,incomplete,70,42,111159.0,28,corresponding_author
 quinnipiac,Quinnipiac University,2015,complete,12,3,5258.0,9,corresponding_author
 quinnipiac,Quinnipiac University,2016,complete,8,4,5428.0,4,corresponding_author
-quinnipiac,Quinnipiac University,2017,complete,12,8,9623.0,4,corresponding_author
+quinnipiac,Quinnipiac University,2017,complete,13,8,9723.0,5,corresponding_author
 quinnipiac,Quinnipiac University,2018,complete,9,6,15024.0,3,corresponding_author
-quinnipiac,Quinnipiac University,2019,complete,10,10,14797.0,0,corresponding_author
-quinnipiac,Quinnipiac University,2020,complete,21,18,30296.0,3,corresponding_author
+quinnipiac,Quinnipiac University,2019,complete,11,11,16386.0,0,corresponding_author
+quinnipiac,Quinnipiac University,2020,complete,20,17,29146.0,3,corresponding_author
 quinnipiac,Quinnipiac University,2021,complete,31,26,43733.0,5,corresponding_author
-quinnipiac,Quinnipiac University,2022,complete,20,17,30316.0,3,corresponding_author
+quinnipiac,Quinnipiac University,2022,complete,20,17,28515.0,3,corresponding_author
 quinnipiac,Quinnipiac University,2023,complete,24,21,42144.0,3,corresponding_author
-quinnipiac,Quinnipiac University,2024,complete,34,26,53405.0,8,corresponding_author
-quinnipiac,Quinnipiac University,2025,complete,47,39,96397.0,8,corresponding_author
-quinnipiac,Quinnipiac University,2026,incomplete,45,39,98540.0,6,corresponding_author
+quinnipiac,Quinnipiac University,2024,complete,32,24,47085.0,8,corresponding_author
+quinnipiac,Quinnipiac University,2025,complete,51,43,100187.0,8,corresponding_author
+quinnipiac,Quinnipiac University,2026,incomplete,52,46,115465.0,6,corresponding_author
 sacredheart,Sacred Heart University,2015,complete,4,2,4269.0,2,corresponding_author
-sacredheart,Sacred Heart University,2016,complete,6,2,3490.0,4,corresponding_author
+sacredheart,Sacred Heart University,2016,complete,7,3,4568.0,4,corresponding_author
 sacredheart,Sacred Heart University,2017,complete,3,2,1699.0,1,corresponding_author
 sacredheart,Sacred Heart University,2018,complete,5,3,6809.0,2,corresponding_author
-sacredheart,Sacred Heart University,2019,complete,8,8,19463.0,0,corresponding_author
-sacredheart,Sacred Heart University,2020,complete,6,6,16812.0,0,corresponding_author
+sacredheart,Sacred Heart University,2019,complete,9,9,19763.0,0,corresponding_author
+sacredheart,Sacred Heart University,2020,complete,5,5,8062.0,0,corresponding_author
 sacredheart,Sacred Heart University,2021,complete,7,7,15972.0,0,corresponding_author
-sacredheart,Sacred Heart University,2022,complete,12,10,20481.0,2,corresponding_author
-sacredheart,Sacred Heart University,2023,complete,8,7,13141.0,1,corresponding_author
-sacredheart,Sacred Heart University,2024,complete,14,11,39066.0,3,corresponding_author
-sacredheart,Sacred Heart University,2025,complete,28,13,33416.0,15,corresponding_author
-sacredheart,Sacred Heart University,2026,incomplete,24,17,43520.0,7,corresponding_author
+sacredheart,Sacred Heart University,2022,complete,11,9,17731.0,2,corresponding_author
+sacredheart,Sacred Heart University,2023,complete,9,8,17641.0,1,corresponding_author
+sacredheart,Sacred Heart University,2024,complete,13,10,33616.0,3,corresponding_author
+sacredheart,Sacred Heart University,2025,complete,27,12,29439.0,15,corresponding_author
+sacredheart,Sacred Heart University,2026,incomplete,29,21,53317.0,8,corresponding_author
 scsu,Southern Connecticut State University,2015,complete,6,1,1134.0,5,corresponding_author
 scsu,Southern Connecticut State University,2016,complete,2,2,5876.0,0,corresponding_author
 scsu,Southern Connecticut State University,2017,complete,6,6,12399.0,0,corresponding_author
@@ -342,59 +342,59 @@ scsu,Southern Connecticut State University,2018,complete,7,7,17850.0,0,correspon
 scsu,Southern Connecticut State University,2019,complete,8,8,12140.0,0,corresponding_author
 scsu,Southern Connecticut State University,2020,complete,8,6,9014.0,2,corresponding_author
 scsu,Southern Connecticut State University,2021,complete,12,9,20919.0,3,corresponding_author
-scsu,Southern Connecticut State University,2022,complete,13,11,26493.0,2,corresponding_author
+scsu,Southern Connecticut State University,2022,complete,14,12,28443.0,2,corresponding_author
 scsu,Southern Connecticut State University,2023,complete,14,13,29837.0,1,corresponding_author
-scsu,Southern Connecticut State University,2024,complete,14,11,31658.0,3,corresponding_author
-scsu,Southern Connecticut State University,2025,complete,18,14,32899.0,4,corresponding_author
-scsu,Southern Connecticut State University,2026,incomplete,15,8,21740.0,7,corresponding_author
-statewide,Connecticut (all 17 institutions),2015,complete,1012,827,2543782.0,185,corresponding_author
-statewide,Connecticut (all 17 institutions),2016,complete,1157,986,3066908.0,171,corresponding_author
-statewide,Connecticut (all 17 institutions),2017,complete,1288,1127,3464274.0,161,corresponding_author
-statewide,Connecticut (all 17 institutions),2018,complete,1425,1192,3799278.0,233,corresponding_author
-statewide,Connecticut (all 17 institutions),2019,complete,1571,1417,3572189.0,154,corresponding_author
-statewide,Connecticut (all 17 institutions),2020,complete,2032,1824,4788735.0,208,corresponding_author
-statewide,Connecticut (all 17 institutions),2021,complete,2421,2190,5802318.0,231,corresponding_author
-statewide,Connecticut (all 17 institutions),2022,complete,2706,2422,6988960.0,284,corresponding_author
-statewide,Connecticut (all 17 institutions),2023,complete,2743,2391,7360870.0,352,corresponding_author
-statewide,Connecticut (all 17 institutions),2024,complete,2890,2535,8373787.0,355,corresponding_author
-statewide,Connecticut (all 17 institutions),2025,complete,3245,2816,10066597.0,429,corresponding_author
-statewide,Connecticut (all 17 institutions),2026,incomplete,3185,2772,9886186.0,413,corresponding_author
-statewide_no_yale,Connecticut without Yale,2015,complete,369,304,796175.0,65,corresponding_author
-statewide_no_yale,Connecticut without Yale,2016,complete,388,327,879917.0,61,corresponding_author
-statewide_no_yale,Connecticut without Yale,2017,complete,451,384,1071516.0,67,corresponding_author
-statewide_no_yale,Connecticut without Yale,2018,complete,512,406,1115616.0,106,corresponding_author
-statewide_no_yale,Connecticut without Yale,2019,complete,547,493,1108788.0,54,corresponding_author
-statewide_no_yale,Connecticut without Yale,2020,complete,665,602,1351946.0,63,corresponding_author
-statewide_no_yale,Connecticut without Yale,2021,complete,794,723,1676910.0,71,corresponding_author
-statewide_no_yale,Connecticut without Yale,2022,complete,808,734,1799184.0,74,corresponding_author
-statewide_no_yale,Connecticut without Yale,2023,complete,842,726,1916417.0,116,corresponding_author
-statewide_no_yale,Connecticut without Yale,2024,complete,936,799,2368138.0,137,corresponding_author
-statewide_no_yale,Connecticut without Yale,2025,complete,1074,874,2627807.0,200,corresponding_author
-statewide_no_yale,Connecticut without Yale,2026,incomplete,994,835,2530398.0,159,corresponding_author
-trinity,Trinity College,2015,complete,11,9,24716.0,2,corresponding_author
+scsu,Southern Connecticut State University,2024,complete,13,10,27283.0,3,corresponding_author
+scsu,Southern Connecticut State University,2025,complete,19,14,32899.0,5,corresponding_author
+scsu,Southern Connecticut State University,2026,incomplete,17,9,27230.0,8,corresponding_author
+statewide,Connecticut (all 17 institutions),2015,complete,1028,843,2593176.0,185,corresponding_author
+statewide,Connecticut (all 17 institutions),2016,complete,1179,1005,3138058.0,174,corresponding_author
+statewide,Connecticut (all 17 institutions),2017,complete,1309,1141,3531171.0,168,corresponding_author
+statewide,Connecticut (all 17 institutions),2018,complete,1434,1202,3823828.0,232,corresponding_author
+statewide,Connecticut (all 17 institutions),2019,complete,1572,1423,3584480.0,149,corresponding_author
+statewide,Connecticut (all 17 institutions),2020,complete,2043,1833,4726243.0,210,corresponding_author
+statewide,Connecticut (all 17 institutions),2021,complete,2442,2214,5842882.0,228,corresponding_author
+statewide,Connecticut (all 17 institutions),2022,complete,2726,2448,7008680.0,278,corresponding_author
+statewide,Connecticut (all 17 institutions),2023,complete,2797,2447,7470206.0,350,corresponding_author
+statewide,Connecticut (all 17 institutions),2024,complete,2926,2570,8340956.0,356,corresponding_author
+statewide,Connecticut (all 17 institutions),2025,complete,3299,2869,10058448.0,430,corresponding_author
+statewide,Connecticut (all 17 institutions),2026,incomplete,3440,3022,10602271.0,418,corresponding_author
+statewide_no_yale,Connecticut without Yale,2015,complete,377,312,813549.0,65,corresponding_author
+statewide_no_yale,Connecticut without Yale,2016,complete,398,335,900956.0,63,corresponding_author
+statewide_no_yale,Connecticut without Yale,2017,complete,461,386,1081364.0,75,corresponding_author
+statewide_no_yale,Connecticut without Yale,2018,complete,524,417,1140753.0,107,corresponding_author
+statewide_no_yale,Connecticut without Yale,2019,complete,551,499,1116852.0,52,corresponding_author
+statewide_no_yale,Connecticut without Yale,2020,complete,662,596,1298538.0,66,corresponding_author
+statewide_no_yale,Connecticut without Yale,2021,complete,805,734,1696843.0,71,corresponding_author
+statewide_no_yale,Connecticut without Yale,2022,complete,801,726,1765869.0,75,corresponding_author
+statewide_no_yale,Connecticut without Yale,2023,complete,863,750,1968135.0,113,corresponding_author
+statewide_no_yale,Connecticut without Yale,2024,complete,941,806,2341623.0,135,corresponding_author
+statewide_no_yale,Connecticut without Yale,2025,complete,1095,893,2615677.0,202,corresponding_author
+statewide_no_yale,Connecticut without Yale,2026,incomplete,1107,932,2771133.0,175,corresponding_author
+trinity,Trinity College,2015,complete,11,9,25076.0,2,corresponding_author
 trinity,Trinity College,2016,complete,5,3,7649.0,2,corresponding_author
-trinity,Trinity College,2017,complete,10,9,17191.0,1,corresponding_author
+trinity,Trinity College,2017,complete,10,9,17291.0,1,corresponding_author
 trinity,Trinity College,2018,complete,9,8,13737.0,1,corresponding_author
 trinity,Trinity College,2019,complete,7,7,10261.0,0,corresponding_author
 trinity,Trinity College,2020,complete,12,11,28111.0,1,corresponding_author
 trinity,Trinity College,2021,complete,13,11,25761.0,2,corresponding_author
-trinity,Trinity College,2022,complete,6,6,9270.0,0,corresponding_author
-trinity,Trinity College,2023,complete,16,11,22173.0,5,corresponding_author
-trinity,Trinity College,2024,complete,15,11,32943.0,4,corresponding_author
-trinity,Trinity College,2025,complete,17,15,37215.0,2,corresponding_author
-trinity,Trinity College,2026,incomplete,11,10,26167.0,1,corresponding_author
-uconn,University of Connecticut (incl. UConn Health),2015,complete,290,256,680218.0,34,corresponding_author
-uconn,University of Connecticut (incl. UConn Health),2016,complete,298,263,727451.0,35,corresponding_author
-uconn,University of Connecticut (incl. UConn Health),2017,complete,347,301,878107.0,46,corresponding_author
-uconn,University of Connecticut (incl. UConn Health),2018,complete,372,319,908359.0,53,corresponding_author
-uconn,University of Connecticut (incl. UConn Health),2019,complete,422,382,885951.0,40,corresponding_author
-uconn,University of Connecticut (incl. UConn Health),2020,complete,527,482,1127251.0,45,corresponding_author
-uconn,University of Connecticut (incl. UConn Health),2021,complete,629,583,1390866.0,46,corresponding_author
-uconn,University of Connecticut (incl. UConn Health),2022,complete,637,590,1494611.0,47,corresponding_author
-uconn,University of Connecticut (incl. UConn Health),2023,complete,640,562,1548503.0,78,corresponding_author
-uconn,University of Connecticut (incl. UConn Health),2024,complete,694,610,1901529.0,84,corresponding_author
-uconn,University of Connecticut (incl. UConn Health),2025,complete,738,647,2011466.0,91,corresponding_author
-uconn,University of Connecticut (incl. UConn Health),2026,incomplete,686,596,1873437.0,90,corresponding_author
+trinity,Trinity College,2022,complete,5,5,8170.0,0,corresponding_author
+trinity,Trinity College,2023,complete,17,12,23503.0,5,corresponding_author
+trinity,Trinity College,2024,complete,16,12,33293.0,4,corresponding_author
+trinity,Trinity College,2025,complete,20,18,43167.0,2,corresponding_author
+trinity,Trinity College,2026,incomplete,14,12,32277.0,2,corresponding_author
+uconn,University of Connecticut (incl. UConn Health),2015,complete,298,264,696972.0,34,corresponding_author
+uconn,University of Connecticut (incl. UConn Health),2016,complete,304,268,742964.0,36,corresponding_author
+uconn,University of Connecticut (incl. UConn Health),2017,complete,351,304,890085.0,47,corresponding_author
+uconn,University of Connecticut (incl. UConn Health),2018,complete,382,330,936508.0,52,corresponding_author
+uconn,University of Connecticut (incl. UConn Health),2019,complete,421,384,893714.0,37,corresponding_author
+uconn,University of Connecticut (incl. UConn Health),2020,complete,527,479,1090633.0,48,corresponding_author
+uconn,University of Connecticut (incl. UConn Health),2021,complete,637,591,1410294.0,46,corresponding_author
+uconn,University of Connecticut (incl. UConn Health),2022,complete,637,589,1480328.0,48,corresponding_author
+uconn,University of Connecticut (incl. UConn Health),2023,complete,653,578,1584420.0,75,corresponding_author
+uconn,University of Connecticut (incl. UConn Health),2024,complete,703,620,1896434.0,83,corresponding_author
+uconn,University of Connecticut (incl. UConn Health),2025,complete,750,659,2002704.0,91,corresponding_author
+uconn,University of Connecticut (incl. UConn Health),2026,incomplete,761,661,2036272.0,100,corresponding_author
 uscga,United States Coast Guard Academy,2016,complete,1,1,738.0,0,corresponding_author
 uscga,United States Coast Guard Academy,2019,complete,1,1,2490.0,0,corresponding_author
 uscga,United States Coast Guard Academy,2021,complete,1,1,2592.0,0,corresponding_author
@@ -404,48 +404,48 @@ uscga,United States Coast Guard Academy,2024,complete,3,3,8620.0,0,corresponding
 uscga,United States Coast Guard Academy,2025,complete,1,1,3290.0,0,corresponding_author
 uscga,United States Coast Guard Academy,2026,incomplete,6,6,21463.0,0,corresponding_author
 usj,University of Saint Joseph,2015,complete,1,1,1839.0,0,corresponding_author
-usj,University of Saint Joseph,2016,complete,3,3,8420.0,0,corresponding_author
-usj,University of Saint Joseph,2017,complete,2,1,3090.0,1,corresponding_author
+usj,University of Saint Joseph,2016,complete,3,3,8520.0,0,corresponding_author
+usj,University of Saint Joseph,2017,complete,2,1,3190.0,1,corresponding_author
 usj,University of Saint Joseph,2018,complete,2,1,2172.0,1,corresponding_author
-usj,University of Saint Joseph,2019,complete,3,1,1699.0,2,corresponding_author
+usj,University of Saint Joseph,2019,complete,4,2,2899.0,2,corresponding_author
 usj,University of Saint Joseph,2020,complete,4,4,5721.0,0,corresponding_author
 usj,University of Saint Joseph,2021,complete,2,2,4126.0,0,corresponding_author
-usj,University of Saint Joseph,2023,complete,3,3,8081.0,0,corresponding_author
-usj,University of Saint Joseph,2024,complete,6,6,10611.0,0,corresponding_author
-usj,University of Saint Joseph,2025,complete,4,4,11990.0,0,corresponding_author
-usj,University of Saint Joseph,2026,incomplete,5,5,13525.0,0,corresponding_author
+usj,University of Saint Joseph,2023,complete,4,4,12081.0,0,corresponding_author
+usj,University of Saint Joseph,2024,complete,6,6,6611.0,0,corresponding_author
+usj,University of Saint Joseph,2025,complete,3,3,10060.0,0,corresponding_author
+usj,University of Saint Joseph,2026,incomplete,7,7,17425.0,0,corresponding_author
 wcsu,Western Connecticut State University,2015,complete,1,1,1165.0,0,corresponding_author
 wcsu,Western Connecticut State University,2017,complete,1,0,0.0,1,corresponding_author
 wcsu,Western Connecticut State University,2018,complete,1,1,1165.0,0,corresponding_author
 wcsu,Western Connecticut State University,2019,complete,2,2,1925.0,0,corresponding_author
 wcsu,Western Connecticut State University,2020,complete,3,2,2846.0,1,corresponding_author
-wcsu,Western Connecticut State University,2021,complete,6,4,4973.0,2,corresponding_author
+wcsu,Western Connecticut State University,2021,complete,7,5,5521.0,2,corresponding_author
 wcsu,Western Connecticut State University,2022,complete,2,1,2700.0,1,corresponding_author
 wcsu,Western Connecticut State University,2023,complete,4,4,5818.0,0,corresponding_author
 wcsu,Western Connecticut State University,2024,complete,5,4,7859.0,1,corresponding_author
 wcsu,Western Connecticut State University,2025,complete,2,1,3043.0,1,corresponding_author
 wcsu,Western Connecticut State University,2026,incomplete,4,2,5490.0,2,corresponding_author
 wesleyan,Wesleyan University,2015,complete,8,5,17118.0,3,corresponding_author
-wesleyan,Wesleyan University,2016,complete,20,16,46027.0,4,corresponding_author
-wesleyan,Wesleyan University,2017,complete,20,16,45826.0,4,corresponding_author
-wesleyan,Wesleyan University,2018,complete,15,15,36644.0,0,corresponding_author
-wesleyan,Wesleyan University,2019,complete,29,26,66802.0,3,corresponding_author
-wesleyan,Wesleyan University,2020,complete,19,17,40695.0,2,corresponding_author
+wesleyan,Wesleyan University,2016,complete,19,16,46347.0,3,corresponding_author
+wesleyan,Wesleyan University,2017,complete,19,15,42996.0,4,corresponding_author
+wesleyan,Wesleyan University,2018,complete,15,15,36904.0,0,corresponding_author
+wesleyan,Wesleyan University,2019,complete,28,25,62825.0,3,corresponding_author
+wesleyan,Wesleyan University,2020,complete,20,18,43445.0,2,corresponding_author
 wesleyan,Wesleyan University,2021,complete,21,20,42798.0,1,corresponding_author
-wesleyan,Wesleyan University,2022,complete,35,33,82113.0,2,corresponding_author
-wesleyan,Wesleyan University,2023,complete,34,25,72991.0,9,corresponding_author
-wesleyan,Wesleyan University,2024,complete,39,32,92835.0,7,corresponding_author
-wesleyan,Wesleyan University,2025,complete,39,35,116445.0,4,corresponding_author
-wesleyan,Wesleyan University,2026,incomplete,56,48,147102.0,8,corresponding_author
-yale,Yale University,2015,complete,645,525,1753597.0,120,corresponding_author
-yale,Yale University,2016,complete,776,665,2208250.0,111,corresponding_author
-yale,Yale University,2017,complete,848,753,2430572.0,95,corresponding_author
-yale,Yale University,2018,complete,920,793,2702539.0,127,corresponding_author
-yale,Yale University,2019,complete,1028,928,2476232.0,100,corresponding_author
-yale,Yale University,2020,complete,1372,1227,3458439.0,145,corresponding_author
-yale,Yale University,2021,complete,1633,1473,4141969.0,160,corresponding_author
-yale,Yale University,2022,complete,1914,1702,5230884.0,212,corresponding_author
-yale,Yale University,2023,complete,1917,1680,5486165.0,237,corresponding_author
-yale,Yale University,2024,complete,1963,1743,6028448.0,220,corresponding_author
-yale,Yale University,2025,complete,2189,1958,7486059.0,231,corresponding_author
-yale,Yale University,2026,incomplete,2204,1948,7393835.0,256,corresponding_author
+wesleyan,Wesleyan University,2022,complete,34,32,76963.0,2,corresponding_author
+wesleyan,Wesleyan University,2023,complete,35,26,78141.0,9,corresponding_author
+wesleyan,Wesleyan University,2024,complete,40,33,94335.0,7,corresponding_author
+wesleyan,Wesleyan University,2025,complete,42,38,119709.0,4,corresponding_author
+wesleyan,Wesleyan University,2026,incomplete,64,54,163345.0,10,corresponding_author
+yale,Yale University,2015,complete,654,534,1787217.0,120,corresponding_author
+yale,Yale University,2016,complete,787,675,2255231.0,112,corresponding_author
+yale,Yale University,2017,complete,859,766,2488421.0,93,corresponding_author
+yale,Yale University,2018,complete,917,792,2701952.0,125,corresponding_author
+yale,Yale University,2019,complete,1025,928,2480459.0,97,corresponding_author
+yale,Yale University,2020,complete,1386,1242,3449355.0,144,corresponding_author
+yale,Yale University,2021,complete,1643,1486,4162600.0,157,corresponding_author
+yale,Yale University,2022,complete,1941,1736,5283919.0,205,corresponding_author
+yale,Yale University,2023,complete,1951,1713,5546561.0,238,corresponding_author
+yale,Yale University,2024,complete,1995,1772,6025058.0,223,corresponding_author
+yale,Yale University,2025,complete,2224,1994,7496925.0,230,corresponding_author
+yale,Yale University,2026,incomplete,2349,2104,7876180.0,245,corresponding_author

@@ -2,85 +2,85 @@
  "1_per_year": [
   {
    "key": "2015",
-   "mine": 12711,
-   "published": 12711,
+   "mine": 12281,
+   "published": 12281,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2016",
-   "mine": 13324,
-   "published": 13324,
+   "mine": 12762,
+   "published": 12762,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2017",
-   "mine": 13604,
-   "published": 13604,
+   "mine": 12940,
+   "published": 12940,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2018",
-   "mine": 13938,
-   "published": 13938,
+   "mine": 13313,
+   "published": 13313,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2019",
-   "mine": 14806,
-   "published": 14806,
+   "mine": 14024,
+   "published": 14024,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2020",
-   "mine": 17069,
-   "published": 17069,
+   "mine": 16313,
+   "published": 16313,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2021",
-   "mine": 17336,
-   "published": 17336,
+   "mine": 16692,
+   "published": 16692,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2022",
-   "mine": 16805,
-   "published": 16805,
+   "mine": 16100,
+   "published": 16100,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2023",
-   "mine": 17025,
-   "published": 17025,
+   "mine": 16193,
+   "published": 16193,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2024",
-   "mine": 18191,
-   "published": 18191,
+   "mine": 17254,
+   "published": 17254,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2025",
-   "mine": 19251,
-   "published": 19251,
+   "mine": 18181,
+   "published": 18181,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2026",
-   "mine": 17987,
-   "published": 17987,
+   "mine": 17663,
+   "published": 17663,
    "diff": 0,
    "ok": true
   }
@@ -88,85 +88,85 @@
  "1_per_year_oa_file": [
   {
    "key": "2015",
-   "mine": 12711,
-   "published": 12711,
+   "mine": 12281,
+   "published": 12281,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2016",
-   "mine": 13324,
-   "published": 13324,
+   "mine": 12762,
+   "published": 12762,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2017",
-   "mine": 13604,
-   "published": 13604,
+   "mine": 12940,
+   "published": 12940,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2018",
-   "mine": 13938,
-   "published": 13938,
+   "mine": 13313,
+   "published": 13313,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2019",
-   "mine": 14806,
-   "published": 14806,
+   "mine": 14024,
+   "published": 14024,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2020",
-   "mine": 17069,
-   "published": 17069,
+   "mine": 16313,
+   "published": 16313,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2021",
-   "mine": 17336,
-   "published": 17336,
+   "mine": 16692,
+   "published": 16692,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2022",
-   "mine": 16805,
-   "published": 16805,
+   "mine": 16100,
+   "published": 16100,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2023",
-   "mine": 17025,
-   "published": 17025,
+   "mine": 16193,
+   "published": 16193,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2024",
-   "mine": 18191,
-   "published": 18191,
+   "mine": 17254,
+   "published": 17254,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2025",
-   "mine": 19251,
-   "published": 19251,
+   "mine": 18181,
+   "published": 18181,
    "diff": 0,
    "ok": true
   },
   {
    "key": "2026",
-   "mine": 17987,
-   "published": 17987,
+   "mine": 17663,
+   "published": 17663,
    "diff": 0,
    "ok": true
   }
@@ -174,43 +174,43 @@
  "2_works": [
   {
    "key": "statewide",
-   "mine": 174060,
-   "published": 174060,
+   "mine": 166053,
+   "published": 166053,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide_no_yale",
-   "mine": 62224,
-   "published": 62224,
+   "mine": 60305,
+   "published": 60305,
    "diff": 0,
    "ok": true
   },
   {
    "key": "yale",
-   "mine": 115117,
-   "published": 115117,
+   "mine": 108910,
+   "published": 108910,
    "diff": 0,
    "ok": true
   },
   {
    "key": "uconn",
-   "mine": 45302,
-   "published": 45302,
+   "mine": 43613,
+   "published": 43613,
    "diff": 0,
    "ok": true
   },
   {
    "key": "wesleyan",
-   "mine": 2723,
-   "published": 2723,
+   "mine": 2707,
+   "published": 2707,
    "diff": 0,
    "ok": true
   },
   {
    "key": "trinity",
-   "mine": 858,
-   "published": 858,
+   "mine": 851,
+   "published": 851,
    "diff": 0,
    "ok": true
   },
@@ -223,64 +223,64 @@
   },
   {
    "key": "quinnipiac",
-   "mine": 2444,
-   "published": 2444,
+   "mine": 2331,
+   "published": 2331,
    "diff": 0,
    "ok": true
   },
   {
    "key": "fairfield",
-   "mine": 1759,
-   "published": 1759,
+   "mine": 1750,
+   "published": 1750,
    "diff": 0,
    "ok": true
   },
   {
    "key": "sacredheart",
-   "mine": 1347,
-   "published": 1347,
+   "mine": 1318,
+   "published": 1318,
    "diff": 0,
    "ok": true
   },
   {
    "key": "hartford",
-   "mine": 1205,
-   "published": 1205,
+   "mine": 1187,
+   "published": 1187,
    "diff": 0,
    "ok": true
   },
   {
    "key": "newhaven",
-   "mine": 1897,
-   "published": 1897,
+   "mine": 1894,
+   "published": 1894,
    "diff": 0,
    "ok": true
   },
   {
    "key": "scsu",
-   "mine": 1660,
-   "published": 1660,
+   "mine": 1651,
+   "published": 1651,
    "diff": 0,
    "ok": true
   },
   {
    "key": "ccsu",
-   "mine": 1402,
-   "published": 1402,
+   "mine": 1383,
+   "published": 1383,
    "diff": 0,
    "ok": true
   },
   {
    "key": "wcsu",
-   "mine": 421,
-   "published": 421,
+   "mine": 420,
+   "published": 420,
    "diff": 0,
    "ok": true
   },
   {
    "key": "ecsu",
-   "mine": 577,
-   "published": 577,
+   "mine": 568,
+   "published": 568,
    "diff": 0,
    "ok": true
   },
@@ -293,15 +293,15 @@
   },
   {
    "key": "bridgeport",
-   "mine": 760,
-   "published": 760,
+   "mine": 759,
+   "published": 759,
    "diff": 0,
    "ok": true
   },
   {
    "key": "usj",
-   "mine": 509,
-   "published": 509,
+   "mine": 482,
+   "published": 482,
    "diff": 0,
    "ok": true
   }
@@ -309,99 +309,99 @@
  "4_free_count": [
   {
    "key": "statewide",
-   "mine": 117714,
-   "published": 117714,
+   "mine": 113630,
+   "published": 113630,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide_no_yale",
-   "mine": 37307,
-   "published": 37307,
+   "mine": 36404,
+   "published": 36404,
    "diff": 0,
    "ok": true
   },
   {
    "key": "yale",
-   "mine": 82724,
-   "published": 82724,
+   "mine": 79472,
+   "published": 79472,
    "diff": 0,
    "ok": true
   },
   {
    "key": "uconn",
-   "mine": 27700,
-   "published": 27700,
+   "mine": 26871,
+   "published": 26871,
    "diff": 0,
    "ok": true
   },
   {
    "key": "wesleyan",
-   "mine": 1878,
-   "published": 1878,
+   "mine": 1858,
+   "published": 1858,
    "diff": 0,
    "ok": true
   },
   {
    "key": "trinity",
-   "mine": 517,
-   "published": 517,
+   "mine": 516,
+   "published": 516,
    "diff": 0,
    "ok": true
   },
   {
    "key": "conncoll",
-   "mine": 368,
-   "published": 368,
+   "mine": 377,
+   "published": 377,
    "diff": 0,
    "ok": true
   },
   {
    "key": "quinnipiac",
-   "mine": 1243,
-   "published": 1243,
+   "mine": 1216,
+   "published": 1216,
    "diff": 0,
    "ok": true
   },
   {
    "key": "fairfield",
-   "mine": 989,
-   "published": 989,
+   "mine": 993,
+   "published": 993,
    "diff": 0,
    "ok": true
   },
   {
    "key": "sacredheart",
-   "mine": 601,
-   "published": 601,
+   "mine": 582,
+   "published": 582,
    "diff": 0,
    "ok": true
   },
   {
    "key": "hartford",
-   "mine": 592,
-   "published": 592,
+   "mine": 590,
+   "published": 590,
    "diff": 0,
    "ok": true
   },
   {
    "key": "newhaven",
-   "mine": 1230,
-   "published": 1230,
+   "mine": 1226,
+   "published": 1226,
    "diff": 0,
    "ok": true
   },
   {
    "key": "scsu",
-   "mine": 902,
-   "published": 902,
+   "mine": 897,
+   "published": 897,
    "diff": 0,
    "ok": true
   },
   {
    "key": "ccsu",
-   "mine": 663,
-   "published": 663,
+   "mine": 653,
+   "published": 653,
    "diff": 0,
    "ok": true
   },
@@ -414,29 +414,29 @@
   },
   {
    "key": "ecsu",
-   "mine": 298,
-   "published": 298,
+   "mine": 299,
+   "published": 299,
    "diff": 0,
    "ok": true
   },
   {
    "key": "uscga",
-   "mine": 116,
-   "published": 116,
+   "mine": 120,
+   "published": 120,
    "diff": 0,
    "ok": true
   },
   {
    "key": "bridgeport",
-   "mine": 602,
-   "published": 602,
+   "mine": 600,
+   "published": 600,
    "diff": 0,
    "ok": true
   },
   {
    "key": "usj",
-   "mine": 268,
-   "published": 268,
+   "mine": 250,
+   "published": 250,
    "diff": 0,
    "ok": true
   }
@@ -444,134 +444,134 @@
  "4_free_share": [
   {
    "key": "statewide",
-   "mine": 0.6762840399862117,
-   "published": 0.6762840399862117,
+   "mine": 0.6842995910944096,
+   "published": 0.6842995910944096,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "statewide_no_yale",
-   "mine": 0.599559655438416,
-   "published": 0.599559655438416,
+   "mine": 0.6036647044192024,
+   "published": 0.6036647044192024,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "yale",
-   "mine": 0.7186080248790361,
-   "published": 0.7186080248790361,
+   "mine": 0.7297034248462033,
+   "published": 0.7297034248462033,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "uconn",
-   "mine": 0.6114520330228246,
-   "published": 0.6114520330228246,
+   "mine": 0.6161236328617614,
+   "published": 0.6161236328617614,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "wesleyan",
-   "mine": 0.689680499449137,
-   "published": 0.689680499449137,
+   "mine": 0.6863686738086443,
+   "published": 0.6863686738086443,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "trinity",
-   "mine": 0.6025641025641025,
-   "published": 0.6025641025641025,
+   "mine": 0.6063454759106933,
+   "published": 0.6063454759106933,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "conncoll",
-   "mine": 0.5333333333333333,
-   "published": 0.5333333333333333,
+   "mine": 0.5463768115942029,
+   "published": 0.5463768115942029,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "quinnipiac",
-   "mine": 0.5085924713584288,
-   "published": 0.5085924713584288,
+   "mine": 0.5216645216645217,
+   "published": 0.5216645216645217,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "fairfield",
-   "mine": 0.5622512791358727,
-   "published": 0.5622512791358727,
+   "mine": 0.5674285714285714,
+   "published": 0.5674285714285714,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "sacredheart",
-   "mine": 0.4461766889383816,
-   "published": 0.4461766889383816,
+   "mine": 0.44157814871016693,
+   "published": 0.44157814871016693,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "hartford",
-   "mine": 0.4912863070539419,
-   "published": 0.4912863070539419,
+   "mine": 0.4970513900589722,
+   "published": 0.4970513900589722,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "newhaven",
-   "mine": 0.6483921982076963,
-   "published": 0.6483921982076963,
+   "mine": 0.6473072861668426,
+   "published": 0.6473072861668426,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "scsu",
-   "mine": 0.5433734939759036,
-   "published": 0.5433734939759036,
+   "mine": 0.5433070866141733,
+   "published": 0.5433070866141733,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "ccsu",
-   "mine": 0.47289586305278175,
-   "published": 0.47289586305278175,
+   "mine": 0.47216196673897326,
+   "published": 0.47216196673897326,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "wcsu",
-   "mine": 0.5130641330166271,
-   "published": 0.5130641330166271,
+   "mine": 0.5142857142857142,
+   "published": 0.5142857142857142,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "ecsu",
-   "mine": 0.5164644714038128,
-   "published": 0.5164644714038128,
+   "mine": 0.5264084507042254,
+   "published": 0.5264084507042254,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "uscga",
-   "mine": 0.6041666666666666,
-   "published": 0.6041666666666666,
+   "mine": 0.625,
+   "published": 0.625,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "bridgeport",
-   "mine": 0.7921052631578948,
-   "published": 0.7921052631578948,
+   "mine": 0.7905138339920948,
+   "published": 0.7905138339920948,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "usj",
-   "mine": 0.5265225933202358,
-   "published": 0.5265225933202358,
+   "mine": 0.5186721991701245,
+   "published": 0.5186721991701245,
    "diff": 0.0,
    "ok": true
   }
@@ -579,99 +579,99 @@
  "3_oa_status": [
   {
    "key": "statewide/diamond",
-   "mine": 1648,
-   "published": 1648,
+   "mine": 1637,
+   "published": 1637,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide/oa_fee_unconfirmed",
-   "mine": 8365,
-   "published": 8365,
+   "mine": 7438,
+   "published": 7438,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide/gold",
-   "mine": 34815,
-   "published": 34815,
+   "mine": 34916,
+   "published": 34916,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide/hybrid",
-   "mine": 17110,
-   "published": 17110,
+   "mine": 16958,
+   "published": 16958,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide/bronze",
-   "mine": 24677,
-   "published": 24677,
+   "mine": 20390,
+   "published": 20390,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide/green",
-   "mine": 31099,
-   "published": 31099,
+   "mine": 32291,
+   "published": 32291,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide/closed",
-   "mine": 56346,
-   "published": 56346,
+   "mine": 52423,
+   "published": 52423,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide_no_yale/diamond",
-   "mine": 376,
-   "published": 376,
+   "mine": 375,
+   "published": 375,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide_no_yale/oa_fee_unconfirmed",
-   "mine": 4059,
-   "published": 4059,
+   "mine": 3809,
+   "published": 3809,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide_no_yale/gold",
-   "mine": 11260,
-   "published": 11260,
+   "mine": 11273,
+   "published": 11273,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide_no_yale/hybrid",
-   "mine": 5139,
-   "published": 5139,
+   "mine": 5130,
+   "published": 5130,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide_no_yale/bronze",
-   "mine": 7575,
-   "published": 7575,
+   "mine": 6539,
+   "published": 6539,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide_no_yale/green",
-   "mine": 8898,
-   "published": 8898,
+   "mine": 9278,
+   "published": 9278,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide_no_yale/closed",
-   "mine": 24917,
-   "published": 24917,
+   "mine": 23901,
+   "published": 23901,
    "diff": 0,
    "ok": true
   },
@@ -691,22 +691,22 @@
   },
   {
    "key": "bridgeport/gold",
-   "mine": 227,
-   "published": 227,
+   "mine": 228,
+   "published": 228,
    "diff": 0,
    "ok": true
   },
   {
    "key": "bridgeport/hybrid",
-   "mine": 72,
-   "published": 72,
+   "mine": 73,
+   "published": 73,
    "diff": 0,
    "ok": true
   },
   {
    "key": "bridgeport/bronze",
-   "mine": 96,
-   "published": 96,
+   "mine": 92,
+   "published": 92,
    "diff": 0,
    "ok": true
   },
@@ -719,57 +719,57 @@
   },
   {
    "key": "bridgeport/closed",
-   "mine": 158,
-   "published": 158,
+   "mine": 159,
+   "published": 159,
    "diff": 0,
    "ok": true
   },
   {
    "key": "yale/diamond",
-   "mine": 1295,
-   "published": 1295,
+   "mine": 1280,
+   "published": 1280,
    "diff": 0,
    "ok": true
   },
   {
    "key": "yale/oa_fee_unconfirmed",
-   "mine": 4399,
-   "published": 4399,
+   "mine": 3707,
+   "published": 3707,
    "diff": 0,
    "ok": true
   },
   {
    "key": "yale/gold",
-   "mine": 24293,
-   "published": 24293,
+   "mine": 24383,
+   "published": 24383,
    "diff": 0,
    "ok": true
   },
   {
    "key": "yale/hybrid",
-   "mine": 12277,
-   "published": 12277,
+   "mine": 12132,
+   "published": 12132,
    "diff": 0,
    "ok": true
   },
   {
    "key": "yale/bronze",
-   "mine": 17560,
-   "published": 17560,
+   "mine": 14232,
+   "published": 14232,
    "diff": 0,
    "ok": true
   },
   {
    "key": "yale/green",
-   "mine": 22900,
-   "published": 22900,
+   "mine": 23738,
+   "published": 23738,
    "diff": 0,
    "ok": true
   },
   {
    "key": "yale/closed",
-   "mine": 32393,
-   "published": 32393,
+   "mine": 29438,
+   "published": 29438,
    "diff": 0,
    "ok": true
   },
@@ -782,15 +782,15 @@
   },
   {
    "key": "trinity/oa_fee_unconfirmed",
-   "mine": 45,
-   "published": 45,
+   "mine": 40,
+   "published": 40,
    "diff": 0,
    "ok": true
   },
   {
    "key": "trinity/gold",
-   "mine": 170,
-   "published": 170,
+   "mine": 175,
+   "published": 175,
    "diff": 0,
    "ok": true
   },
@@ -803,22 +803,22 @@
   },
   {
    "key": "trinity/bronze",
-   "mine": 81,
-   "published": 81,
+   "mine": 76,
+   "published": 76,
    "diff": 0,
    "ok": true
   },
   {
    "key": "trinity/green",
-   "mine": 154,
-   "published": 154,
+   "mine": 158,
+   "published": 158,
    "diff": 0,
    "ok": true
   },
   {
    "key": "trinity/closed",
-   "mine": 341,
-   "published": 341,
+   "mine": 335,
+   "published": 335,
    "diff": 0,
    "ok": true
   }
@@ -826,78 +826,78 @@
  "5_apc_works": [
   {
    "key": "statewide/upper",
-   "mine": 51925,
-   "published": 51925,
+   "mine": 51874,
+   "published": 51874,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide/corresponding",
-   "mine": 22490,
-   "published": 22490,
+   "mine": 22755,
+   "published": 22755,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide_no_yale/upper",
-   "mine": 16399,
-   "published": 16399,
+   "mine": 16403,
+   "published": 16403,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide_no_yale/corresponding",
-   "mine": 7386,
-   "published": 7386,
+   "mine": 7478,
+   "published": 7478,
    "diff": 0,
    "ok": true
   },
   {
    "key": "yale/upper",
-   "mine": 36570,
-   "published": 36570,
+   "mine": 36515,
+   "published": 36515,
    "diff": 0,
    "ok": true
   },
   {
    "key": "yale/corresponding",
-   "mine": 15205,
-   "published": 15205,
+   "mine": 15382,
+   "published": 15382,
    "diff": 0,
    "ok": true
   },
   {
    "key": "uconn/upper",
-   "mine": 12434,
-   "published": 12434,
+   "mine": 12397,
+   "published": 12397,
    "diff": 0,
    "ok": true
   },
   {
    "key": "uconn/corresponding",
-   "mine": 5594,
-   "published": 5594,
+   "mine": 5663,
+   "published": 5663,
    "diff": 0,
    "ok": true
   },
   {
    "key": "quinnipiac/upper",
-   "mine": 609,
-   "published": 609,
+   "mine": 614,
+   "published": 614,
    "diff": 0,
    "ok": true
   },
   {
    "key": "quinnipiac/corresponding",
-   "mine": 228,
-   "published": 228,
+   "mine": 231,
+   "published": 231,
    "diff": 0,
    "ok": true
   },
   {
    "key": "bridgeport/upper",
-   "mine": 299,
-   "published": 299,
+   "mine": 301,
+   "published": 301,
    "diff": 0,
    "ok": true
   },
@@ -912,85 +912,85 @@
  "5_apc_priced": [
   {
    "key": "statewide/upper",
-   "mine": 45639,
-   "published": 45639,
+   "mine": 45615,
+   "published": 45615,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide/corresponding",
-   "mine": 19727,
-   "published": 19727,
+   "mine": 19995,
+   "published": 19995,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide_no_yale/upper",
-   "mine": 14300,
-   "published": 14300,
+   "mine": 14306,
+   "published": 14306,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide_no_yale/corresponding",
-   "mine": 6372,
-   "published": 6372,
+   "mine": 6454,
+   "published": 6454,
    "diff": 0,
    "ok": true
   },
   {
    "key": "yale/upper",
-   "mine": 32274,
-   "published": 32274,
+   "mine": 32244,
+   "published": 32244,
    "diff": 0,
    "ok": true
   },
   {
    "key": "yale/corresponding",
-   "mine": 13447,
-   "published": 13447,
+   "mine": 13638,
+   "published": 13638,
    "diff": 0,
    "ok": true
   },
   {
    "key": "uconn/upper",
-   "mine": 11134,
-   "published": 11134,
+   "mine": 11111,
+   "published": 11111,
    "diff": 0,
    "ok": true
   },
   {
    "key": "uconn/corresponding",
-   "mine": 4995,
-   "published": 4995,
+   "mine": 5066,
+   "published": 5066,
    "diff": 0,
    "ok": true
   },
   {
    "key": "quinnipiac/upper",
-   "mine": 525,
-   "published": 525,
+   "mine": 530,
+   "published": 530,
    "diff": 0,
    "ok": true
   },
   {
    "key": "quinnipiac/corresponding",
-   "mine": 178,
-   "published": 178,
+   "mine": 180,
+   "published": 180,
    "diff": 0,
    "ok": true
   },
   {
    "key": "bridgeport/upper",
-   "mine": 234,
-   "published": 234,
+   "mine": 235,
+   "published": 235,
    "diff": 0,
    "ok": true
   },
   {
    "key": "bridgeport/corresponding",
-   "mine": 154,
-   "published": 154,
+   "mine": 153,
+   "published": 153,
    "diff": 0,
    "ok": true
   }
@@ -998,85 +998,85 @@
  "5_apc_usd": [
   {
    "key": "statewide/upper",
-   "mine": 145279579,
-   "published": 145279579.0,
+   "mine": 144083689,
+   "published": 144083689.0,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "statewide/corresponding",
-   "mine": 59827698,
-   "published": 59827698.0,
+   "mine": 60118128,
+   "published": 60118128.0,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "statewide_no_yale/upper",
-   "mine": 40796344,
-   "published": 40796344.0,
+   "mine": 40386534,
+   "published": 40386534.0,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "statewide_no_yale/corresponding",
-   "mine": 16712414,
-   "published": 16712414.0,
+   "mine": 16740159,
+   "published": 16740159.0,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "yale/upper",
-   "mine": 107629988,
-   "published": 107629988.0,
+   "mine": 106827192,
+   "published": 106827192.0,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "yale/corresponding",
-   "mine": 43403154,
-   "published": 43403154.0,
+   "mine": 43677698,
+   "published": 43677698.0,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "uconn/upper",
-   "mine": 32584284,
-   "published": 32584284.0,
+   "mine": 32244605,
+   "published": 32244605.0,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "uconn/corresponding",
-   "mine": 13554312,
-   "published": 13554312.0,
+   "mine": 13625056,
+   "published": 13625056.0,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "quinnipiac/upper",
-   "mine": 1235499,
-   "published": 1235499.0,
+   "mine": 1226580,
+   "published": 1226580.0,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "quinnipiac/corresponding",
-   "mine": 346421,
-   "published": 346421.0,
+   "mine": 342629,
+   "published": 342629.0,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "bridgeport/upper",
-   "mine": 480187,
-   "published": 480187.0,
+   "mine": 484224,
+   "published": 484224.0,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "bridgeport/corresponding",
-   "mine": 321838,
-   "published": 321838.0,
+   "mine": 324935,
+   "published": 324935.0,
    "diff": 0.0,
    "ok": true
   }
@@ -1084,134 +1084,134 @@
  "6_corr_with": [
   {
    "key": "statewide",
-   "mine": 145969,
-   "published": 145969,
+   "mine": 143235,
+   "published": 143235,
    "diff": 0,
    "ok": true
   },
   {
    "key": "statewide_no_yale",
-   "mine": 52296,
-   "published": 52296,
+   "mine": 51748,
+   "published": 51748,
    "diff": 0,
    "ok": true
   },
   {
    "key": "yale",
-   "mine": 96364,
-   "published": 96364,
+   "mine": 94161,
+   "published": 94161,
    "diff": 0,
    "ok": true
   },
   {
    "key": "uconn",
-   "mine": 38407,
-   "published": 38407,
+   "mine": 37924,
+   "published": 37924,
    "diff": 0,
    "ok": true
   },
   {
    "key": "wesleyan",
-   "mine": 2242,
-   "published": 2242,
+   "mine": 2238,
+   "published": 2238,
    "diff": 0,
    "ok": true
   },
   {
    "key": "trinity",
-   "mine": 773,
-   "published": 773,
+   "mine": 769,
+   "published": 769,
    "diff": 0,
    "ok": true
   },
   {
    "key": "conncoll",
-   "mine": 623,
-   "published": 623,
+   "mine": 625,
+   "published": 625,
    "diff": 0,
    "ok": true
   },
   {
    "key": "quinnipiac",
-   "mine": 2010,
-   "published": 2010,
+   "mine": 1980,
+   "published": 1980,
    "diff": 0,
    "ok": true
   },
   {
    "key": "fairfield",
-   "mine": 1340,
-   "published": 1340,
+   "mine": 1336,
+   "published": 1336,
    "diff": 0,
    "ok": true
   },
   {
    "key": "sacredheart",
-   "mine": 1111,
-   "published": 1111,
+   "mine": 1101,
+   "published": 1101,
    "diff": 0,
    "ok": true
   },
   {
    "key": "hartford",
-   "mine": 982,
-   "published": 982,
+   "mine": 971,
+   "published": 971,
    "diff": 0,
    "ok": true
   },
   {
    "key": "newhaven",
-   "mine": 1563,
-   "published": 1563,
+   "mine": 1572,
+   "published": 1572,
    "diff": 0,
    "ok": true
   },
   {
    "key": "scsu",
-   "mine": 1254,
-   "published": 1254,
+   "mine": 1253,
+   "published": 1253,
    "diff": 0,
    "ok": true
   },
   {
    "key": "ccsu",
-   "mine": 1133,
-   "published": 1133,
+   "mine": 1129,
+   "published": 1129,
    "diff": 0,
    "ok": true
   },
   {
    "key": "wcsu",
-   "mine": 350,
-   "published": 350,
+   "mine": 349,
+   "published": 349,
    "diff": 0,
    "ok": true
   },
   {
    "key": "ecsu",
-   "mine": 482,
-   "published": 482,
+   "mine": 477,
+   "published": 477,
    "diff": 0,
    "ok": true
   },
   {
    "key": "uscga",
-   "mine": 153,
-   "published": 153,
+   "mine": 152,
+   "published": 152,
    "diff": 0,
    "ok": true
   },
   {
    "key": "bridgeport",
-   "mine": 633,
-   "published": 633,
+   "mine": 635,
+   "published": 635,
    "diff": 0,
    "ok": true
   },
   {
    "key": "usj",
-   "mine": 421,
-   "published": 421,
+   "mine": 413,
+   "published": 413,
    "diff": 0,
    "ok": true
   }
@@ -1219,134 +1219,134 @@
  "6_corr_share": [
   {
    "key": "statewide",
-   "mine": 0.8386131219119843,
-   "published": 0.8386131219119843,
+   "mine": 0.8625860418059295,
+   "published": 0.8625860418059295,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "statewide_no_yale",
-   "mine": 0.8404474157881203,
-   "published": 0.8404474157881203,
+   "mine": 0.8581046347732361,
+   "published": 0.8581046347732361,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "yale",
-   "mine": 0.8370961717209447,
-   "published": 0.8370961717209447,
+   "mine": 0.8645762556239096,
+   "published": 0.8645762556239096,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "uconn",
-   "mine": 0.8477992141627301,
-   "published": 0.8477992141627301,
+   "mine": 0.8695572421067113,
+   "published": 0.8695572421067113,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "wesleyan",
-   "mine": 0.8233565919941241,
-   "published": 0.8233565919941241,
+   "mine": 0.8267454746952346,
+   "published": 0.8267454746952346,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "trinity",
-   "mine": 0.9009324009324009,
-   "published": 0.9009324009324009,
+   "mine": 0.9036427732079906,
+   "published": 0.9036427732079906,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "conncoll",
-   "mine": 0.9028985507246376,
-   "published": 0.9028985507246376,
+   "mine": 0.9057971014492754,
+   "published": 0.9057971014492754,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "quinnipiac",
-   "mine": 0.8224222585924713,
-   "published": 0.8224222585924713,
+   "mine": 0.8494208494208494,
+   "published": 0.8494208494208494,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "fairfield",
-   "mine": 0.7617964752700398,
-   "published": 0.7617964752700398,
+   "mine": 0.7634285714285715,
+   "published": 0.7634285714285715,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "sacredheart",
-   "mine": 0.8247958426132146,
-   "published": 0.8247958426132146,
+   "mine": 0.8353566009104704,
+   "published": 0.8353566009104704,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "hartford",
-   "mine": 0.8149377593360996,
-   "published": 0.8149377593360996,
+   "mine": 0.8180286436394272,
+   "published": 0.8180286436394272,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "newhaven",
-   "mine": 0.8239325250395361,
-   "published": 0.8239325250395361,
+   "mine": 0.8299894403379092,
+   "published": 0.8299894403379092,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "scsu",
-   "mine": 0.755421686746988,
-   "published": 0.755421686746988,
+   "mine": 0.7589339794064204,
+   "published": 0.7589339794064204,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "ccsu",
-   "mine": 0.8081312410841655,
-   "published": 0.8081312410841655,
+   "mine": 0.8163412870571222,
+   "published": 0.8163412870571222,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "wcsu",
-   "mine": 0.831353919239905,
-   "published": 0.831353919239905,
+   "mine": 0.830952380952381,
+   "published": 0.830952380952381,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "ecsu",
-   "mine": 0.8353552859618717,
-   "published": 0.8353552859618717,
+   "mine": 0.8397887323943662,
+   "published": 0.8397887323943662,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "uscga",
-   "mine": 0.796875,
-   "published": 0.796875,
+   "mine": 0.7916666666666666,
+   "published": 0.7916666666666666,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "bridgeport",
-   "mine": 0.8328947368421052,
-   "published": 0.8328947368421052,
+   "mine": 0.836627140974967,
+   "published": 0.836627140974967,
    "diff": 0.0,
    "ok": true
   },
   {
    "key": "usj",
-   "mine": 0.8271119842829077,
-   "published": 0.8271119842829077,
+   "mine": 0.8568464730290456,
+   "published": 0.8568464730290456,
    "diff": 0.0,
    "ok": true
   }
@@ -1361,15 +1361,15 @@
   },
   {
    "key": "rank1 works",
-   "mine": 41329,
-   "published": 41329,
+   "mine": 36121,
+   "published": 36121,
    "diff": 0,
    "ok": true
   },
   {
    "key": "rank1 closed",
-   "mine": 15367,
-   "published": 15367,
+   "mine": 12562,
+   "published": 12562,
    "diff": 0,
    "ok": true
   },
@@ -1382,15 +1382,15 @@
   },
   {
    "key": "rank2 works",
-   "mine": 21865,
-   "published": 21865,
+   "mine": 22010,
+   "published": 22010,
    "diff": 0,
    "ok": true
   },
   {
    "key": "rank2 closed",
-   "mine": 6136,
-   "published": 6136,
+   "mine": 5981,
+   "published": 5981,
    "diff": 0,
    "ok": true
   },
@@ -1403,20 +1403,20 @@
   },
   {
    "key": "rank3 works",
-   "mine": 15948,
-   "published": 15948,
+   "mine": 15444,
+   "published": 15444,
    "diff": 0,
    "ok": true
   },
   {
    "key": "rank3 closed",
-   "mine": 5546,
-   "published": 5546,
+   "mine": 5909,
+   "published": 5909,
    "diff": 0,
    "ok": true
   },
   {
-   "key": "rank4 name: Wolters Kluwer | Wolters Kluwer",
+   "key": "rank4 name: Informa | Informa",
    "mine": 1,
    "published": 1,
    "diff": 0,
@@ -1424,20 +1424,20 @@
   },
   {
    "key": "rank4 works",
-   "mine": 9572,
-   "published": 9572,
+   "mine": 7567,
+   "published": 7567,
    "diff": 0,
    "ok": true
   },
   {
    "key": "rank4 closed",
-   "mine": 5284,
-   "published": 5284,
+   "mine": 4498,
+   "published": 4498,
    "diff": 0,
    "ok": true
   },
   {
-   "key": "rank5 name: Informa | Informa",
+   "key": "rank5 name: Wolters Kluwer | Wolters Kluwer",
    "mine": 1,
    "published": 1,
    "diff": 0,
@@ -1445,15 +1445,15 @@
   },
   {
    "key": "rank5 works",
-   "mine": 7234,
-   "published": 7234,
+   "mine": 8995,
+   "published": 8995,
    "diff": 0,
    "ok": true
   },
   {
    "key": "rank5 closed",
-   "mine": 4443,
-   "published": 4443,
+   "mine": 4479,
+   "published": 4479,
    "diff": 0,
    "ok": true
   }

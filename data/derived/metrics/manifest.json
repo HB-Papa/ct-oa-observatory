@@ -1,7 +1,7 @@
 {
-  "snapshot_date": "2026-11-24",
-  "generated_at": "2026-11-24T23:38:58+00:00",
-  "works_in_scope": 192047,
+  "snapshot_date": "2026-12-08",
+  "generated_at": "2026-12-08T03:20:51+00:00",
+  "works_in_scope": 183716,
   "tables": {
     "oa_category_by_year": {
       "rows": 1596,
@@ -20,15 +20,15 @@
       "note": "Share free to read, 2015-2025 pooled."
     },
     "fields_2015_2025": {
-      "rows": 216,
+      "rows": 217,
       "note": "OpenAlex fields: top 10 by output and top 10 by closed works, 2015-2025."
     },
     "topics_2015_2025": {
-      "rows": 287,
+      "rows": 288,
       "note": "OpenAlex topics: top 10 by output and top 10 by closed works, 2015-2025."
     },
     "publishers_2015_2025": {
-      "rows": 230,
+      "rows": 229,
       "note": "Publishers (top of OpenAlex host organization lineage): top 10 by output and by closed works, 2015-2025."
     },
     "apc_estimates_by_year": {
