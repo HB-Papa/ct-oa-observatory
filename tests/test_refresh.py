@@ -38,3 +38,13 @@ def test_lost_articles_fail():
 def test_big_share_jump_fails():
     assert any("Statewide share" in f for f in failed(checks(OLD, table(10000, 0.71), COMPLETE)))
     assert any("8 points" in f for f in failed(checks(OLD, table(10000, 0.67, a_share=0.6), COMPLETE)))
+
+
+def test_accept_overrides_change_checks_but_never_the_harvest_check():
+    from pipeline.refresh_report import decide
+    drop = checks(OLD, table(9500, 0.67), COMPLETE)          # statewide -5%
+    assert decide(drop, None) == (False, ["PASS", "FAIL", "PASS", "PASS", "PASS"])
+    assert decide(drop, "OpenAlex reclassified work types") == (True, ["PASS", "ACCEPTED", "PASS", "PASS", "PASS"])
+    gap = pd.DataFrame({"group_by_count": [100, 50], "diff": [-3, 0]})
+    short = checks(OLD, OLD, gap)                             # incomplete download
+    assert decide(short, "any reason")[0] is False

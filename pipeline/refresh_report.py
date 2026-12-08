@@ -15,7 +15,12 @@ Checks (thresholds are deliberately loose; real month-to-month change is small):
 - No institution with at least 200 articles loses more than 10% of them, and no
   institution's share free to read moves by more than 8 points.
 
-Usage: python -m pipeline.refresh_report [--baseline GIT_REF]   (default HEAD)
+A run started by hand can accept a larger change than these limits with
+--accept "reason" (for example, when OpenAlex reclassifies work types). The
+reason is written into the report and the changelog. The harvest check can
+never be overridden: an incomplete download is never published.
+
+Usage: python -m pipeline.refresh_report [--baseline GIT_REF] [--accept REASON]
 Writes data/logs/refresh_report.md, and site/src/lib/changelog.json when the
 snapshot date changed and every check passed.
 """
@@ -70,11 +75,24 @@ def checks(old: pd.DataFrame, new: pd.DataFrame, comp: pd.DataFrame) -> list[tup
     return out
 
 
-def report(old_snap: str, new_snap: str, old: pd.DataFrame, new: pd.DataFrame, results) -> str:
+def decide(results, accept: str | None) -> tuple[bool, list[str]]:
+    """(publish?, status per check). The first check (harvest completeness)
+    can never be accepted; the change-size checks can, with a reason."""
+    statuses = []
+    for i, (_, ok, _) in enumerate(results):
+        statuses.append("PASS" if ok else ("ACCEPTED" if accept and i > 0 else "FAIL"))
+    return "FAIL" not in statuses, statuses
+
+
+def report(old_snap: str, new_snap: str, old: pd.DataFrame, new: pd.DataFrame, results,
+           statuses: list[str] | None = None, accept: str | None = None) -> str:
     o, n = old.set_index("entity"), new.set_index("entity")
+    statuses = statuses or ["PASS" if ok else "FAIL" for _, ok, _ in results]
     lines = [f"# Data refresh: {old_snap} to {new_snap}", "",
              "| Check | Result | Detail |", "|---|---|---|"]
-    lines += [f"| {name} | {'PASS' if ok else 'FAIL'} | {detail} |" for name, ok, detail in results]
+    lines += [f"| {name} | {st} | {detail} |" for (name, _, detail), st in zip(results, statuses)]
+    if "ACCEPTED" in statuses:
+        lines += ["", f"Larger change accepted by hand. Reason: {accept}"]
     lines += ["", "| Entity | Articles before | Articles after | Free to read before | after |", "|---|---:|---:|---:|---:|"]
     for k in n.index:
         if k in o.index:
@@ -83,7 +101,7 @@ def report(old_snap: str, new_snap: str, old: pd.DataFrame, new: pd.DataFrame, r
     return "\n".join(lines) + "\n"
 
 
-def add_changelog(new_snap: str, old: pd.DataFrame, new: pd.DataFrame) -> None:
+def add_changelog(new_snap: str, old: pd.DataFrame, new: pd.DataFrame, note: str | None = None) -> None:
     o, n = old.set_index("entity"), new.set_index("entity")
     entries = json.loads(CHANGELOG.read_text(encoding="utf-8"))
     if any(e.get("snapshot") == new_snap for e in entries):
@@ -97,7 +115,7 @@ def add_changelog(new_snap: str, old: pd.DataFrame, new: pd.DataFrame) -> None:
             f"{n.loc['statewide', 'works']:,} (was {o.loc['statewide', 'works']:,}).",
             f"Without Yale: {n.loc['statewide_no_yale', 'free_to_read_share']:.1%} "
             f"(was {o.loc['statewide_no_yale', 'free_to_read_share']:.1%}).",
-        ],
+        ] + ([note] if note else []),
     })
     CHANGELOG.write_text(json.dumps(entries, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
@@ -105,24 +123,27 @@ def add_changelog(new_snap: str, old: pd.DataFrame, new: pd.DataFrame) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--baseline", default="HEAD")
+    ap.add_argument("--accept", default="", help="reason for accepting a larger change (hand-started runs only)")
     args = ap.parse_args()
+    accept = args.accept.strip() or None
     old = old_csv(args.baseline, "free_to_read_2015_2025.csv")
     new = pd.read_csv(DERIVED / "metrics" / "free_to_read_2015_2025.csv")
     old_snap = old_json(args.baseline, "manifest.json")["snapshot_date"]
     new_snap = json.loads((DERIVED / "metrics" / "manifest.json").read_text(encoding="utf-8"))["snapshot_date"]
     comp = pd.read_csv(DERIVED / "quality" / "completeness_by_institution_year.csv")
     results = checks(old, new, comp)
-    text = report(old_snap, new_snap, old, new, results)
+    publish, statuses = decide(results, accept)
+    text = report(old_snap, new_snap, old, new, results, statuses, accept)
     LOGS.mkdir(parents=True, exist_ok=True)
     (LOGS / "refresh_report.md").write_text(text, encoding="utf-8")
     if os.getenv("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
             f.write(text)
     print(text)
-    if not all(ok for _, ok, _ in results):
+    if not publish:
         sys.exit("Refresh checks failed: nothing will be published.")
     if new_snap != old_snap:
-        add_changelog(new_snap, old, new)
+        add_changelog(new_snap, old, new, accept if "ACCEPTED" in statuses else None)
         print("Changelog entry added.")
 
 
